@@ -23,6 +23,8 @@ website:
         text: Projects
       - href: leadership.qmd
         text: Leadership
+      - href: muddshpe.qmd
+        text: muddSHPE
       - href: resume.qmd
         text: Resume
     right:

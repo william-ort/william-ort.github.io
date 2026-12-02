@@ -46,20 +46,6 @@ My work has included:
 - Adapting the PIV workflow for horizontal-fin experiments
 - Processing velocity fields and examining wake and vortex structures in MATLAB using **PIVlab**
 
-## Key Results
-
-Across the configurations tested, fully submerged horizontal fins produced **higher thrust coefficients than surface-crossing fins in most cases**.
-
-The highest trial-averaged thrust coefficient was approximately
-
-$$C_T \approx 4.9$$
-
-for a **1/16-in-thick fin** in the horizontal, fully submerged configuration at **2 Hz** (amplitude 2), shown in the plot below.
-
-These results provide a direct experimental comparison between fully submerged and surface-crossing flapping-fin propulsion and help quantify how interaction with the free surface influences thrust production.
-
-![Thrust coefficient vs. flapping frequency at amplitude 2 (D = 10 cm) for four fin thicknesses. Points are averaged across trials (error bars shown). Solid lines: horizontal fins; dashed lines: vertical fins.](images/film-ct-plot.png){fig-alt="Plot of thrust coefficient versus flapping frequency for four fin thicknesses, horizontal and vertical orientations" width=90%}
-
 ## Experimental Methods
 
 ### Thrust Measurement
@@ -96,11 +82,7 @@ For the horizontal configuration, I adapted the existing PIV workflow and implem
 
 The resulting velocity fields allow us to connect changes in measured thrust with changes in wake structure and vortex formation.
 
-::: {layout-ncol=2}
-![The tank lit by the 532 nm laser sheet during a PIV run.](images/film-piv-setup.jpg){fig-alt="Flapping-fin tank illuminated by a green laser sheet"}
-
-![Vorticity field from PIVlab, showing the trailing-edge vortex shed behind the fin (black line).](images/film-vorticity.png){fig-alt="Color map of vorticity behind a flapping fin"}
-:::
+![The tank lit by the 532 nm laser sheet during a PIV run.](images/film-piv-setup.jpg){fig-alt="Flapping-fin tank illuminated by a green laser sheet" width=85%}
 
 ## Aspect-Ratio and Surface-Crossing Experiments
 
@@ -124,11 +106,30 @@ The resulting data are being analyzed alongside the horizontal-fin experiments t
 
 **Hardware:** ATI Mini40 six-axis load cell, NI DAQ, high-speed camera, laser-sheet PIV system
 
-## Conference Presentation
+## Conference Poster
 
-I will present this research at the **APS Division of Fluid Dynamics Annual Meeting in November 2026**.
+```{=html}
+<div class="poster-citation">
+  <span class="eyebrow">Presented at the 2026 APS Division of Fluid Dynamics Meeting</span>
+  <p class="poster-title">Propulsive Performance of Varied Aspect Ratio Flexible Fins in Fully &amp; Partially Submerged Configurations</p>
+  <p class="poster-authors">Eduardo Ambriz Lazo, <strong>William Ortega</strong>, Emilia Barck, Naomi Horiguchi, and Leah Mendelson</p>
+  <p class="poster-meta"><i class="bi bi-geo-alt" aria-hidden="true"></i> Orlando, Florida &nbsp;·&nbsp; <i class="bi bi-calendar-event" aria-hidden="true"></i> November 21–24, 2026</p>
+  <a class="btn btn-primary" href="files/FILM_Poster_APSDFD26.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Open Poster (PDF)</a>
+</div>
 
-The presentation focuses on experimental results from **horizontal fully submerged fin configurations and fin aspect-ratio studies**, including comparisons of thrust performance and wake behavior across different operating conditions.
+<div class="poster-frame poster-frame-desktop">
+  <iframe src="files/FILM_Poster_APSDFD26.pdf#navpanes=0&amp;view=FitH" title="APS DFD 2026 conference poster (PDF)" loading="lazy">
+    <p>Your browser can't display the PDF here. <a href="files/FILM_Poster_APSDFD26.pdf" target="_blank" rel="noopener">Open the poster PDF</a>.</p>
+  </iframe>
+</div>
+
+<div class="poster-preview-mobile">
+  <a href="files/FILM_Poster_APSDFD26.pdf" target="_blank" rel="noopener">
+    <img src="images/film-poster-apsdfd26.jpg" alt="Preview of the APS DFD 2026 conference poster: Propulsive Performance of Varied Aspect Ratio Flexible Fins in Fully and Partially Submerged Configurations" loading="lazy">
+  </a>
+  <p class="poster-caption">Tap the poster to open the full-resolution PDF and zoom in.</p>
+</div>
+```
 
 ::: {layout-ncol=2}
 ![Presenting my summer research poster at Harvey Mudd.](images/film-poster.jpg){fig-alt="William standing next to his research poster"}

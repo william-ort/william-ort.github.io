@@ -1,0 +1,108 @@
+---
+pagetitle: "muddSHPE"
+description: "An AI-powered career preparation platform for engineering students, built for SHPE at Harvey Mudd College."
+toc: true
+---
+
+```{=html}
+<section class="app-hero">
+  <div class="app-hero-meta">
+    <span class="eyebrow">ENGR 190BO · Harvey Mudd College</span>
+    <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>In active development</span>
+  </div>
+  <h1 class="app-hero-name">muddSHPE</h1>
+  <p class="app-hero-tagline">Making career preparation more accessible to engineering students.</p>
+  <p class="app-hero-intro">An AI-powered career preparation platform designed to help students navigate internship applications, prepare for interviews, and connect their technical experiences with professional opportunities.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary btn-launch" href="https://muddshpe-production.up.railway.app/" target="_blank" rel="noopener">
+      Launch Application <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+    </a>
+    <a class="btn btn-outline" href="#demo"><i class="bi bi-play-circle" aria-hidden="true"></i> Watch Demo</a>
+  </div>
+</section>
+```
+
+## Motivation
+
+As a co-founder and co-president of SHPE at Harvey Mudd College, I recognized how challenging it can be for students to navigate internship applications, technical interviews, and career fairs.
+
+Students often have valuable technical and leadership experiences but struggle to communicate their relevance to specific opportunities. I wanted to develop a centralized platform that makes personalized career preparation more accessible, actionable, and organized.
+
+## Demo {#demo}
+
+```{=html}
+<!-- To add the demo video, replace the .demo-placeholder div below with, e.g.:
+     <div class="demo-embed"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="muddSHPE demo" allowfullscreen></iframe></div> -->
+<div class="demo-placeholder" role="img" aria-label="Demo video placeholder">
+  <i class="bi bi-play-circle" aria-hidden="true"></i>
+  <span class="demo-title">Demo video coming soon</span>
+  <span class="demo-sub">A walkthrough of the application will be added here.</span>
+</div>
+```
+
+## Current Features
+
+```{=html}
+<div class="card-grid feature-grid">
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></div>
+    <h3>Application Preparation</h3>
+    <p>Identify relevant experiences, receive resume improvement suggestions, and understand gaps between qualifications and job descriptions.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-chat-square-quote" aria-hidden="true"></i></div>
+    <h3>Interview Preparation</h3>
+    <p>Generate personalized behavioral questions, STAR prompts, technical review topics, and questions to ask recruiters and engineers.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-search" aria-hidden="true"></i></div>
+    <h3>Internship Discovery</h3>
+    <p>Discover internship opportunities based on individual interests, experiences, and technical skills.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-people" aria-hidden="true"></i></div>
+    <h3>Professional Networking</h3>
+    <p>Identify potential professional contacts and prepare for networking conversations.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-building" aria-hidden="true"></i></div>
+    <h3>Convention Preparation</h3>
+    <p>Explore historical SHPE convention directories, research companies, and generate personalized career fair preparation.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-mic" aria-hidden="true"></i></div>
+    <h3>Mock Interviews</h3>
+    <p>Practice behavioral and technical interview questions, receive structured AI feedback, and compare responses across multiple attempts.</p>
+  </div>
+</div>
+```
+
+## Development
+
+This project was developed as part of ENGR 190BO at Harvey Mudd College through an iterative, AI-assisted software development process.
+
+I acted as the product designer and developer, defining requirements, reviewing implementation plans, testing features, and incorporating user feedback.
+
+```{=html}
+<div class="tech-label">Technologies</div>
+<ul class="tech-pills">
+  <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>JavaScript</li><li>Railway</li><li>GitHub</li><li>Claude Code</li><li>ChatGPT</li>
+</ul>
+```
+
+## Responsible AI
+
+::: {.ai-panel}
+The platform emphasizes evidence-based recommendations grounded in students' resumes, job descriptions, and sourced company information.
+
+AI-generated feedback supports preparation rather than predicting hiring outcomes or replacing independent judgment.
+:::
+
+## Future Development
+
+muddSHPE is under active development. Planned next steps include:
+
+- Voice-based mock interview practice.
+- Scanned resume and image support.
+- Harvey Mudd-specific account access.
+- Continued usability and reliability improvements.

@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
 
   var targets = document.querySelectorAll(
-    "main .work-card, main .now-item, main h2, main h3:not(.work-card h3), main p:not(.work-card p):not(.now-item p), main ul, main ol, main figure, main .columns, main iframe, main .btn"
+    "main .work-card, main .feature-card, main .now-item,main h2, main h3:not(.work-card h3):not(.feature-card h3), main p:not(.work-card p):not(.feature-card p):not(.now-item p), main ul, main ol, main figure, main .columns, main iframe, main .btn"
   );
   document.documentElement.classList.add("reveal-ready");
   var io = new IntersectionObserver(function (entries) {
@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (el.closest(".hero")) return;            // hero has its own entrance animation
     el.classList.add("reveal");
     // stagger cards in the same grid
-    if (el.classList.contains("work-card") || el.classList.contains("now-item")) {
+    if (el.classList.contains("work-card") || el.classList.contains("feature-card") || el.classList.contains("now-item")) {
       var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
       el.style.transitionDelay = (idx * 0.08) + "s";
     }

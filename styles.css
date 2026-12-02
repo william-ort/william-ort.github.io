@@ -164,6 +164,78 @@ iframe { margin-top: 1rem; background: white; border: 1px solid var(--line); bor
 @media (max-width: 992px) { .now-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .now-grid { grid-template-columns: 1fr; } }
 
+/* ===== muddSHPE page ===== */
+.app-hero { margin: 1.5rem 0 2rem; }
+.app-hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.9rem; }
+.status-pill {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--accent-dark); background: #f7efe0; border-radius: 999px; padding: 0.2rem 0.7rem;
+}
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+.app-hero-name { font-size: clamp(2.4rem, 6vw, 3.4rem); margin: 0.35rem 0 0.4rem; border: 0; }
+.app-hero-tagline { font-size: 1.3rem; font-weight: 600; color: var(--ink); margin-bottom: 0.6rem; }
+.app-hero-intro { font-size: 1.08rem; color: var(--muted); max-width: 44rem; }
+.app-hero-name, .app-hero-tagline, .app-hero-intro, .app-hero .hero-actions { animation: rise 0.8s ease both; }
+.btn-launch { font-size: 1.08rem; padding: 0.8rem 1.5rem; }
+.btn-launch .bi { margin-left: 0.35rem; }
+.btn .bi { vertical-align: -0.1em; }
+
+.demo-placeholder {
+  aspect-ratio: 16 / 9; width: 100%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.35rem;
+  background: var(--panel); border: 2px dashed var(--line); border-radius: var(--radius);
+  color: var(--muted); text-align: center; padding: 1rem; margin: 1rem 0 1.5rem;
+}
+.demo-placeholder .bi { font-size: 3.2rem; color: var(--accent); line-height: 1; }
+.demo-placeholder .demo-title { font-weight: 700; color: var(--ink); font-size: 1.1rem; }
+.demo-placeholder .demo-sub { font-size: 0.92rem; }
+.demo-embed { aspect-ratio: 16 / 9; margin: 1rem 0 1.5rem; }
+.demo-embed iframe { width: 100%; height: 100% !important; margin: 0; }
+
+.feature-card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 1.15rem 1.2rem 1.25rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.feature-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); border-color: #e9d9b8; }
+.feature-icon {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  background: #f7efe0; color: var(--accent-dark); font-size: 1.35rem;
+}
+.feature-card h3 { font-size: 1.08rem; margin: 0.8rem 0 0.35rem; }
+.feature-card p { color: var(--muted); font-size: 0.95rem; margin: 0; }
+
+.tech-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-dark); margin-top: 1.2rem; }
+.tech-pills { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.tech-pills li {
+  margin: 0; font-size: 0.9rem; font-weight: 600;
+  border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 0.25rem 0.8rem;
+}
+
+.ai-panel {
+  background: #fbf7ef; border: 1px solid #ecdcbc; border-left: 4px solid var(--accent);
+  border-radius: var(--radius); padding: 1.1rem 1.3rem; margin: 1rem 0 1.5rem;
+}
+.ai-panel p:last-child { margin-bottom: 0; }
+
+/* ===== Research: conference poster ===== */
+.poster-citation {
+  background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  border-radius: var(--radius); padding: 1.1rem 1.3rem 1.25rem; margin: 1rem 0 1.25rem;
+}
+.poster-citation .poster-title { font-size: 1.15rem; font-weight: 700; color: var(--ink); margin: 0.35rem 0 0.4rem; line-height: 1.4; }
+.poster-citation .poster-authors { margin: 0 0 0.3rem; }
+.poster-citation .poster-meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 0.9rem; }
+/* 7:5 = the poster's 14:9 page plus room for the browser PDF toolbar */
+.poster-frame { aspect-ratio: 7 / 5; width: 100%; margin: 0 0 1.5rem; }
+.poster-frame iframe { width: 100%; height: 100%; margin: 0; }
+main .poster-preview-mobile { display: none; margin: 0 0 1.5rem; }
+.poster-preview-mobile img { width: 100%; height: auto; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.poster-preview-mobile .poster-caption { font-size: 0.88rem; color: var(--muted); text-align: center; margin: 0.5rem 0 0; }
+
 /* ===== Mobile ===== */
 @media (max-width: 768px) {
   main.content { padding-left: 1rem; padding-right: 1rem; }
@@ -172,4 +244,11 @@ iframe { margin-top: 1rem; background: white; border: 1px solid var(--line); bor
   .hero-actions { justify-content: center; }
   .hero-tagline { margin-left: auto; margin-right: auto; }
   iframe { height: 700px !important; }
+  .app-hero { text-align: center; }
+  .app-hero-meta { justify-content: center; }
+  .app-hero-intro { margin-left: auto; margin-right: auto; }
+  .app-hero .hero-actions .btn { width: 100%; }
+  main .poster-frame-desktop { display: none; }
+  main .poster-preview-mobile { display: block; }
+  .poster-citation .btn { width: 100%; }
 }
