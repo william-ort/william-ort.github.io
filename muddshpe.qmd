@@ -31,13 +31,12 @@ Students often have valuable technical and leadership experiences but struggle t
 ## Demo {#demo}
 
 ```{=html}
-<!-- To add the demo video, replace the .demo-placeholder div below with, e.g.:
-     <div class="demo-embed"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="muddSHPE demo" allowfullscreen></iframe></div> -->
-<div class="demo-placeholder" role="img" aria-label="Demo video placeholder">
-  <i class="bi bi-play-circle" aria-hidden="true"></i>
-  <span class="demo-title">Demo video coming soon</span>
-  <span class="demo-sub">A walkthrough of the application will be added here.</span>
+<div class="demo-embed">
+  <iframe src="https://www.youtube.com/embed/BQeZxx2g2tc?rel=0" title="muddSHPE demo video" loading="lazy"
+    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
+<p class="demo-link"><a href="https://youtu.be/BQeZxx2g2tc" target="_blank" rel="noopener"><i class="bi bi-youtube" aria-hidden="true"></i> Watch on YouTube</a></p>
 ```
 
 ## Current Features
