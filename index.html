@@ -123,6 +123,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Leadership</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./muddshpe.html"> 
+<span class="menu-text">muddSHPE</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./resume.html"> 
 <span class="menu-text">Resume</span></a>
   </li>  
@@ -205,7 +209,7 @@ ul.task-list li input[type="checkbox"] {
     <div class="body">
       <span class="tag">Research</span>
       <h3 class="anchored">Flapping-Fin Propulsion</h3>
-      <p>Built an 80/20 laser frame and a milled fin mount, then ran 100+ trials with a peak trial-averaged thrust coefficient of about 4.9.</p>
+      <p>Built an 80/20 laser frame and a milled fin mount, ran 100+ force and PIV trials, and co-authored an APS DFD 2026 poster.</p>
     </div>
   </a>
   <a class="work-card" href="research.html#marc">
@@ -264,7 +268,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
 
   var targets = document.querySelectorAll(
-    "main .work-card, main .now-item, main h2, main h3:not(.work-card h3), main p:not(.work-card p):not(.now-item p), main ul, main ol, main figure, main .columns, main iframe, main .btn"
+    "main .work-card, main .feature-card, main .now-item,main h2, main h3:not(.work-card h3):not(.feature-card h3), main p:not(.work-card p):not(.feature-card p):not(.now-item p), main ul, main ol, main figure, main .columns, main iframe, main .btn"
   );
   document.documentElement.classList.add("reveal-ready");
   var io = new IntersectionObserver(function (entries) {
@@ -277,7 +281,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (el.closest(".hero")) return;            // hero has its own entrance animation
     el.classList.add("reveal");
     // stagger cards in the same grid
-    if (el.classList.contains("work-card") || el.classList.contains("now-item")) {
+    if (el.classList.contains("work-card") || el.classList.contains("feature-card") || el.classList.contains("now-item")) {
       var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
       el.style.transitionDelay = (idx * 0.08) + "s";
     }

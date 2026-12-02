@@ -76,35 +76,6 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Research – William Ortega">
@@ -150,6 +121,10 @@ window.Quarto = {
 <span class="menu-text">Leadership</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./muddshpe.html"> 
+<span class="menu-text">muddSHPE</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./resume.html"> 
 <span class="menu-text">Resume</span></a>
   </li>  
@@ -191,7 +166,6 @@ window.Quarto = {
   <li><a href="#flow-imaging-research-lab-harvey-mudd-college" id="toc-flow-imaging-research-lab-harvey-mudd-college" class="nav-link" data-scroll-target="#flow-imaging-research-lab-harvey-mudd-college">Flow Imaging Research Lab — Harvey Mudd College</a></li>
   <li><a href="#research-focus" id="toc-research-focus" class="nav-link" data-scroll-target="#research-focus">Research Focus</a></li>
   <li><a href="#my-contributions" id="toc-my-contributions" class="nav-link" data-scroll-target="#my-contributions">My Contributions</a></li>
-  <li><a href="#key-results" id="toc-key-results" class="nav-link" data-scroll-target="#key-results">Key Results</a></li>
   <li><a href="#experimental-methods" id="toc-experimental-methods" class="nav-link" data-scroll-target="#experimental-methods">Experimental Methods</a>
   <ul class="collapse">
   <li><a href="#thrust-measurement" id="toc-thrust-measurement" class="nav-link" data-scroll-target="#thrust-measurement">Thrust Measurement</a></li>
@@ -199,7 +173,7 @@ window.Quarto = {
   </ul></li>
   <li><a href="#aspect-ratio-and-surface-crossing-experiments" id="toc-aspect-ratio-and-surface-crossing-experiments" class="nav-link" data-scroll-target="#aspect-ratio-and-surface-crossing-experiments">Aspect-Ratio and Surface-Crossing Experiments</a></li>
   <li><a href="#tools-methods" id="toc-tools-methods" class="nav-link" data-scroll-target="#tools-methods">Tools &amp; Methods</a></li>
-  <li><a href="#conference-presentation" id="toc-conference-presentation" class="nav-link" data-scroll-target="#conference-presentation">Conference Presentation</a></li>
+  <li><a href="#conference-poster" id="toc-conference-poster" class="nav-link" data-scroll-target="#conference-poster">Conference Poster</a></li>
   </ul></li>
   <li><a href="#marc" id="toc-marc" class="nav-link" data-scroll-target="#marc">Rocketry</a>
   <ul class="collapse">
@@ -275,20 +249,6 @@ window.Quarto = {
 <li>Processing velocity fields and examining wake and vortex structures in MATLAB using <strong>PIVlab</strong></li>
 </ul>
 </section>
-<section id="key-results" class="level2">
-<h2 class="anchored" data-anchor-id="key-results">Key Results</h2>
-<p>Across the configurations tested, fully submerged horizontal fins produced <strong>higher thrust coefficients than surface-crossing fins in most cases</strong>.</p>
-<p>The highest trial-averaged thrust coefficient was approximately</p>
-<p><span class="math display">\[C_T \approx 4.9\]</span></p>
-<p>for a <strong>1/16-in-thick fin</strong> in the horizontal, fully submerged configuration at <strong>2 Hz</strong> (amplitude 2), shown in the plot below.</p>
-<p>These results provide a direct experimental comparison between fully submerged and surface-crossing flapping-fin propulsion and help quantify how interaction with the free surface influences thrust production.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/film-ct-plot.png" class="img-fluid figure-img" style="width:90.0%" alt="Plot of thrust coefficient versus flapping frequency for four fin thicknesses, horizontal and vertical orientations"></p>
-<figcaption>Thrust coefficient vs.&nbsp;flapping frequency at amplitude 2 (D = 10 cm) for four fin thicknesses. Points are averaged across trials (error bars shown). Solid lines: horizontal fins; dashed lines: vertical fins.</figcaption>
-</figure>
-</div>
-</section>
 <section id="experimental-methods" class="level2">
 <h2 class="anchored" data-anchor-id="experimental-methods">Experimental Methods</h2>
 <section id="thrust-measurement" class="level3">
@@ -319,25 +279,11 @@ window.Quarto = {
 </ol>
 <p>For the horizontal configuration, I adapted the existing PIV workflow and implemented a <strong>spline-based correction method</strong> to reduce interference from load-cell reflections in the measurement region.</p>
 <p>The resulting velocity fields allow us to connect changes in measured thrust with changes in wake structure and vortex formation.</p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="images/film-piv-setup.jpg" class="img-fluid figure-img" alt="Flapping-fin tank illuminated by a green laser sheet"></p>
+<p><img src="images/film-piv-setup.jpg" class="img-fluid figure-img" style="width:85.0%" alt="Flapping-fin tank illuminated by a green laser sheet"></p>
 <figcaption>The tank lit by the 532 nm laser sheet during a PIV run.</figcaption>
 </figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/film-vorticity.png" class="img-fluid figure-img" alt="Color map of vorticity behind a flapping fin"></p>
-<figcaption>Vorticity field from PIVlab, showing the trailing-edge vortex shed behind the fin (black line).</figcaption>
-</figure>
-</div>
-</div>
-</div>
 </div>
 </section>
 </section>
@@ -359,10 +305,28 @@ window.Quarto = {
 <p><strong>Analysis:</strong> MATLAB, PIVlab, thrust-coefficient analysis, velocity-field processing, vortex/wake analysis</p>
 <p><strong>Hardware:</strong> ATI Mini40 six-axis load cell, NI DAQ, high-speed camera, laser-sheet PIV system</p>
 </section>
-<section id="conference-presentation" class="level2">
-<h2 class="anchored" data-anchor-id="conference-presentation">Conference Presentation</h2>
-<p>I will present this research at the <strong>APS Division of Fluid Dynamics Annual Meeting in November 2026</strong>.</p>
-<p>The presentation focuses on experimental results from <strong>horizontal fully submerged fin configurations and fin aspect-ratio studies</strong>, including comparisons of thrust performance and wake behavior across different operating conditions.</p>
+<section id="conference-poster" class="level2">
+<h2 class="anchored" data-anchor-id="conference-poster">Conference Poster</h2>
+<div class="poster-citation">
+  <span class="eyebrow">Presented at the 2026 APS Division of Fluid Dynamics Meeting</span>
+  <p class="poster-title">Propulsive Performance of Varied Aspect Ratio Flexible Fins in Fully &amp; Partially Submerged Configurations</p>
+  <p class="poster-authors">Eduardo Ambriz Lazo, <strong>William Ortega</strong>, Emilia Barck, Naomi Horiguchi, and Leah Mendelson</p>
+  <p class="poster-meta"><i class="bi bi-geo-alt" aria-hidden="true"></i> Orlando, Florida &nbsp;·&nbsp; <i class="bi bi-calendar-event" aria-hidden="true"></i> November 21–24, 2026</p>
+  <a class="btn btn-primary" href="files/FILM_Poster_APSDFD26.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Open Poster (PDF)</a>
+</div>
+
+<div class="poster-frame poster-frame-desktop">
+  <iframe src="files/FILM_Poster_APSDFD26.pdf#navpanes=0&amp;view=FitH" title="APS DFD 2026 conference poster (PDF)" loading="lazy">
+    <p>Your browser can't display the PDF here. <a href="files/FILM_Poster_APSDFD26.pdf" target="_blank" rel="noopener">Open the poster PDF</a>.</p>
+  </iframe>
+</div>
+
+<div class="poster-preview-mobile">
+  <a href="files/FILM_Poster_APSDFD26.pdf" target="_blank" rel="noopener">
+    <img src="images/film-poster-apsdfd26.jpg" alt="Preview of the APS DFD 2026 conference poster: Propulsive Performance of Varied Aspect Ratio Flexible Fins in Fully and Partially Submerged Configurations" loading="lazy">
+  </a>
+  <p class="poster-caption">Tap the poster to open the full-resolution PDF and zoom in.</p>
+</div>
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
@@ -418,7 +382,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
 
   var targets = document.querySelectorAll(
-    "main .work-card, main .now-item, main h2, main h3:not(.work-card h3), main p:not(.work-card p):not(.now-item p), main ul, main ol, main figure, main .columns, main iframe, main .btn"
+    "main .work-card, main .feature-card, main .now-item,main h2, main h3:not(.work-card h3):not(.feature-card h3), main p:not(.work-card p):not(.feature-card p):not(.now-item p), main ul, main ol, main figure, main .columns, main iframe, main .btn"
   );
   document.documentElement.classList.add("reveal-ready");
   var io = new IntersectionObserver(function (entries) {
@@ -431,7 +395,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (el.closest(".hero")) return;            // hero has its own entrance animation
     el.classList.add("reveal");
     // stagger cards in the same grid
-    if (el.classList.contains("work-card") || el.classList.contains("now-item")) {
+    if (el.classList.contains("work-card") || el.classList.contains("feature-card") || el.classList.contains("now-item")) {
       var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
       el.style.transitionDelay = (idx * 0.08) + "s";
     }
