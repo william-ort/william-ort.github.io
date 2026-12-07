@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="An AI-powered career preparation platform for engineering students, built for SHPE at Harvey Mudd College.">
+<meta name="description" content="Personalized internship application and interview preparation for engineering students, built for SHPE at Harvey Mudd College.">
 
 <title>muddSHPE – William Ortega</title>
 <style>
@@ -48,6 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-ea1971949f186b5d7ecce1fd3cf000e4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,7 +83,7 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="muddSHPE">
-<meta property="og:description" content="An AI-powered career preparation platform for engineering students, built for SHPE at Harvey Mudd College.">
+<meta property="og:description" content="Personalized internship application and interview preparation for engineering students, built for SHPE at Harvey Mudd College.">
 <meta property="og:image" content="https://william-ort.github.io/images/headshot.jpg">
 <meta property="og:site_name" content="William Ortega">
 </head>
@@ -163,12 +166,25 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#motivation" id="toc-motivation" class="nav-link active" data-scroll-target="#motivation">Motivation</a></li>
-  <li><a href="#demo" id="toc-demo" class="nav-link" data-scroll-target="#demo">Demo</a></li>
+  <li><a href="#demo" id="toc-demo" class="nav-link active" data-scroll-target="#demo">Demo</a></li>
+  <li><a href="#problem-and-intended-users" id="toc-problem-and-intended-users" class="nav-link" data-scroll-target="#problem-and-intended-users">Problem and Intended Users</a></li>
+  <li><a href="#how-it-works" id="toc-how-it-works" class="nav-link" data-scroll-target="#how-it-works">How It Works</a></li>
   <li><a href="#current-features" id="toc-current-features" class="nav-link" data-scroll-target="#current-features">Current Features</a></li>
-  <li><a href="#development" id="toc-development" class="nav-link" data-scroll-target="#development">Development</a></li>
+  <li><a href="#design-and-development-process" id="toc-design-and-development-process" class="nav-link" data-scroll-target="#design-and-development-process">Design and Development Process</a>
+  <ul class="collapse">
+  <li><a href="#problem-identification-and-initial-design" id="toc-problem-identification-and-initial-design" class="nav-link" data-scroll-target="#problem-identification-and-initial-design">Problem identification and initial design</a></li>
+  <li><a href="#how-the-design-evolved" id="toc-how-the-design-evolved" class="nav-link" data-scroll-target="#how-the-design-evolved">How the design evolved</a></li>
+  <li><a href="#incremental-ai-assisted-development" id="toc-incremental-ai-assisted-development" class="nav-link" data-scroll-target="#incremental-ai-assisted-development">Incremental, AI-assisted development</a></li>
+  </ul></li>
+  <li><a href="#user-testing-and-feedback" id="toc-user-testing-and-feedback" class="nav-link" data-scroll-target="#user-testing-and-feedback">User Testing and Feedback</a>
+  <ul class="collapse">
+  <li><a href="#design-review" id="toc-design-review" class="nav-link" data-scroll-target="#design-review">Design review</a></li>
+  <li><a href="#pod-feedback" id="toc-pod-feedback" class="nav-link" data-scroll-target="#pod-feedback">Pod feedback</a></li>
+  </ul></li>
+  <li><a href="#system-architecture" id="toc-system-architecture" class="nav-link" data-scroll-target="#system-architecture">System Architecture</a></li>
   <li><a href="#responsible-ai" id="toc-responsible-ai" class="nav-link" data-scroll-target="#responsible-ai">Responsible AI</a></li>
   <li><a href="#future-development" id="toc-future-development" class="nav-link" data-scroll-target="#future-development">Future Development</a></li>
+  <li><a href="#about-the-developer" id="toc-about-the-developer" class="nav-link" data-scroll-target="#about-the-developer">About the Developer</a></li>
   </ul>
 </nav>
     </div>
@@ -184,19 +200,15 @@ ul.task-list li input[type="checkbox"] {
     <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>In active development</span>
   </div>
   <h1 class="app-hero-name">muddSHPE</h1>
-  <p class="app-hero-tagline">Making career preparation more accessible to engineering students.</p>
-  <p class="app-hero-intro">An AI-powered career preparation platform designed to help students navigate internship applications, prepare for interviews, and connect their technical experiences with professional opportunities.</p>
+  <p class="app-hero-tagline">Personalized internship application and interview preparation for engineering students.</p>
+  <p class="app-hero-intro">A web application I built for the Harvey Mudd College chapter of SHPE, the Society of Hispanic Professional Engineers. SHPE is a national organization that supports Hispanic students and professionals in engineering and STEM, and its annual National Convention brings thousands of students together with employers for career fairs, interviews, and workshops. As the chapter's co-founder and co-president, I wanted members to have one place to tailor applications, practice interviews, and prepare for conventions.</p>
   <div class="hero-actions">
     <a class="btn btn-primary btn-launch" href="https://muddshpe-production.up.railway.app/" target="_blank" rel="noopener">
       Launch Application <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
     </a>
     <a class="btn btn-outline" href="#demo"><i class="bi bi-play-circle" aria-hidden="true"></i> Watch Demo</a>
   </div>
-</section>
-<section id="motivation" class="level2">
-<h2 class="anchored" data-anchor-id="motivation">Motivation</h2>
-<p>As a co-founder and co-president of SHPE at Harvey Mudd College, I recognized how challenging it can be for students to navigate internship applications, technical interviews, and career fairs.</p>
-<p>Students often have valuable technical and leadership experiences but struggle to communicate their relevance to specific opportunities. I wanted to develop a centralized platform that makes personalized career preparation more accessible, actionable, and organized.</p>
+  <p class="access-note"><i class="bi bi-lock" aria-hidden="true"></i> Sign-in is restricted to HMC-managed Google accounts.</p>
 </section>
 <section id="demo" class="level2">
 <h2 class="anchored" data-anchor-id="demo">Demo</h2>
@@ -205,68 +217,291 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p class="demo-link"><a href="https://youtu.be/BQeZxx2g2tc" target="_blank" rel="noopener"><i class="bi bi-youtube" aria-hidden="true"></i> Watch on YouTube</a></p>
 </section>
+<section id="problem-and-intended-users" class="level2">
+<h2 class="anchored" data-anchor-id="problem-and-intended-users">Problem and Intended Users</h2>
+<p>Running the chapter, I saw how hard internship applications, technical interviews, and career fairs can be for students. Many have strong technical and leadership experience but struggle to show how it fits a specific posting.</p>
+<p>muddSHPE is built for Harvey Mudd engineering students, starting with SHPE members, who are applying for internships or preparing for the SHPE National Convention and career fairs. It turns a student’s own resume and a real job posting into specific, organized application and interview preparation.</p>
+</section>
+<section id="how-it-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-it-works">How It Works</h2>
+<p><span class="zoom-hint"><span class="bi bi-zoom-in" aria-hidden="true"></span> Select any screenshot to view it full size.</span></p>
+<div class="walkthrough">
+<div class="walk-step">
+<p><span class="walk-num" aria-hidden="true">1</span></p>
+<section id="add-a-resume-and-a-job-posting" class="level3 unlisted">
+<h3 class="unlisted anchored" data-anchor-id="add-a-resume-and-a-job-posting">Add a resume and a job posting</h3>
+<p><a href="images/muddshpe/walk-1-create-plan.jpg" class="lightbox" data-gallery="walkthrough" data-glightbox="description: .lightbox-desc-1;"><img src="images/muddshpe/walk-1-create-plan.jpg" class="img-fluid" alt="Create a prep plan screen with a resume upload box for PDF, PNG, or JPEG files, a saved-resume dropdown, and a text box for resume or experience."></a></p>
+<p>Students upload a resume, choose a saved one, or paste their experience. Standard PDFs are parsed on the server with pypdf, and scanned PDFs and images are read on the device with OCR. They then add a posting from internship search, saved postings, an imported URL, or a pasted description.</p>
+</section>
+</div>
+<div class="walk-step">
+<p><span class="walk-num" aria-hidden="true">2</span></p>
+<section id="review-personalized-preparation" class="level3 unlisted">
+<h3 class="unlisted anchored" data-anchor-id="review-personalized-preparation">Review personalized preparation</h3>
+<p><a href="images/muddshpe/walk-2-application-prep.jpg" class="lightbox" data-gallery="walkthrough" data-glightbox="description: .lightbox-desc-2;"><img src="images/muddshpe/walk-2-application-prep.jpg" class="img-fluid" alt="Application prep plan overview with tabs for next actions, resume suggestions, experiences, gaps, questions, and people to contact. Labels mark quotes from the resume and from the job posting."></a></p>
+<p>The LLM returns an application or interview plan. Quotes are labeled as coming from the student’s resume or from the posting, and anything the resume doesn’t show is listed as a gap to clarify instead of being filled in.</p>
+</section>
+</div>
+<div class="walk-step">
+<p><span class="walk-num" aria-hidden="true">3</span></p>
+<section id="practice-the-interview" class="level3 unlisted">
+<h3 class="unlisted anchored" data-anchor-id="practice-the-interview">Practice the interview</h3>
+<p><a href="images/muddshpe/walk-3-voice-practice.jpg" class="lightbox" data-gallery="walkthrough" data-glightbox="description: .lightbox-desc-3;"><img src="images/muddshpe/walk-3-voice-practice.jpg" class="img-fluid" alt="Mock interview question about debugging a hardware and software integration issue, shown with the resume line it was based on and options to answer by typing or speaking."></a></p>
+<p>Students answer AI-written practice questions by typing or speaking and get rubric-based feedback. Each question shows the resume evidence it was based on, and the app states that scores are practice assessments, not hiring predictions.</p>
+</section>
+</div>
+</div>
+<div class="ai-panel">
+<p><strong>Why use an LLM?</strong> Resumes and job postings are unstructured free text written in many different styles. Matching a student’s experiences to a posting’s requirements, explaining the connection, and writing role-specific questions takes language understanding that keyword matching alone can’t provide. Conventional code handles the rest: deduplication, filtering, ownership checks, and verifying that every quoted piece of evidence actually appears in the student’s documents.</p>
+</div>
+</section>
 <section id="current-features" class="level2">
 <h2 class="anchored" data-anchor-id="current-features">Current Features</h2>
 <div class="card-grid feature-grid">
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></div>
-    <h3 class="anchored">Application Preparation</h3>
-    <p>Identify relevant experiences, receive resume improvement suggestions, and understand gaps between qualifications and job descriptions.</p>
+    <h3 class="anchored">Application &amp; Interview Preparation</h3>
+    <p>Separate modes for applying (resume suggestions, next actions, gaps) and interviewing (STAR prompts, technical topics, questions to ask), with linked plans for the same job.</p>
   </div>
   <div class="feature-card">
-    <div class="feature-icon"><i class="bi bi-chat-square-quote" aria-hidden="true"></i></div>
-    <h3 class="anchored">Interview Preparation</h3>
-    <p>Generate personalized behavioral questions, STAR prompts, technical review topics, and questions to ask recruiters and engineers.</p>
+    <div class="feature-icon"><i class="bi bi-link-45deg" aria-hidden="true"></i></div>
+    <h3 class="anchored">Job Posting Import</h3>
+    <p>Import one link or up to five at once from Greenhouse, Lever, Ashby, and other sites with structured job data. Manual entry stays available.</p>
   </div>
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-search" aria-hidden="true"></i></div>
-    <h3 class="anchored">Internship Discovery</h3>
-    <p>Discover internship opportunities based on individual interests, experiences, and technical skills.</p>
+    <h3 class="anchored">Internship Discovery &amp; Matching</h3>
+    <p>Combines JSearch results and saved postings, narrows them with keyword filtering, and returns up to 15 LLM recommendations with qualitative fit labels and quoted evidence.</p>
   </div>
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-people" aria-hidden="true"></i></div>
     <h3 class="anchored">Professional Networking</h3>
-    <p>Identify potential professional contacts and prepare for networking conversations.</p>
+    <p>Finds up to three potential contacts at a target company through Tavily and shows the search evidence behind each suggestion.</p>
   </div>
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-building" aria-hidden="true"></i></div>
     <h3 class="anchored">Convention Preparation</h3>
-    <p>Explore historical SHPE convention directories, research companies, and generate personalized career fair preparation.</p>
+    <p>A shared SHPE convention directory plus personalized preparation for each selected company: sourced research, an elevator pitch, and questions for recruiters.</p>
   </div>
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-mic" aria-hidden="true"></i></div>
-    <h3 class="anchored">Mock Interviews</h3>
-    <p>Practice behavioral and technical interview questions, receive structured AI feedback, and compare responses across multiple attempts.</p>
+    <h3 class="anchored">Typed &amp; Spoken Mock Interviews</h3>
+    <p>Behavioral, technical, or mixed sessions answered by typing or speaking, with separate rubrics, retries, and saved history.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-file-earmark-image" aria-hidden="true"></i></div>
+    <h3 class="anchored">Scanned PDF &amp; Image Resumes</h3>
+    <p>Scanned PDFs and PNG or JPEG resumes are read on the device with self-hosted Tesseract.js and PDF.js, and the extracted text stays editable.</p>
   </div>
 </div>
 </section>
-<section id="development" class="level2">
-<h2 class="anchored" data-anchor-id="development">Development</h2>
-<p>This project was developed as part of ENGR 190BO at Harvey Mudd College through an iterative, AI-assisted software development process.</p>
-<p>I acted as the product designer and developer, defining requirements, reviewing implementation plans, testing features, and incorporating user feedback.</p>
+<section id="design-and-development-process" class="level2">
+<h2 class="anchored" data-anchor-id="design-and-development-process">Design and Development Process</h2>
+<section id="problem-identification-and-initial-design" class="level3">
+<h3 class="anchored" data-anchor-id="problem-identification-and-initial-design">Problem identification and initial design</h3>
+<p>I started from problems I had seen as co-president: students weren’t sure which experiences to highlight, how to prepare for a specific interview, or how to approach companies at the convention. My first wireframe tested one question: is a ranked, role-specific plan more useful than a general chatbot answer?</p>
+<p>Before any code was written, I set the project’s scope and rules for Claude Code: a single core flow (resume and job posting in, tailored plan out), a phone-friendly layout, no secrets in source code, and a requirement that the AI never invent experiences. Convention tools and live job search were deliberately left for later.</p>
+</section>
+<section id="how-the-design-evolved" class="level3">
+<h3 class="anchored" data-anchor-id="how-the-design-evolved">How the design evolved</h3>
+<div class="evo-grid">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/muddshpe/evo-1-wireframe.png" class="lightbox" data-gallery="evolution" title="Early wireframe. Feedback that it felt cluttered on a phone led me to split the plan into separate views."><img src="images/muddshpe/evo-1-wireframe.png" class="img-fluid figure-img" alt="Early wireframe of a prep plan with three columns: Lead with, STAR stories, and Review, plus a gap warning and a Practice questions button."></a></p>
+<figcaption><strong>Early wireframe.</strong> Feedback that it felt cluttered on a phone led me to split the plan into separate views.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/muddshpe/evo-2-first-redesign.jpg" class="lightbox" data-gallery="evolution" title="First redesign. Its automated tests passed, but I rejected the oversized headline, generic “Get started” button, example-plan graphic, and abrupt navy-to-white split."><img src="images/muddshpe/evo-2-first-redesign.jpg" class="img-fluid figure-img" alt="First redesign with a large all-caps headline reading Walk into your interview ready, a Get started button, and a white section with a placeholder plan preview."></a></p>
+<figcaption><strong>First redesign.</strong> Its automated tests passed, but I rejected the oversized headline, generic “Get started” button, example-plan graphic, and abrupt navy-to-white split.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/muddshpe/evo-3-revised-redesign.jpg" class="lightbox" data-gallery="evolution" title="Revised direction. A continuous navy background, lighter cards, smaller headings, and separate Find, Prepare, and Review views."><img src="images/muddshpe/evo-3-revised-redesign.jpg" class="img-fluid figure-img" alt="Revised Career Prep home page on a navy background with three white cards: Search engineering postings, Create a prep plan, and Come back to saved plans."></a></p>
+<figcaption><strong>Revised direction.</strong> A continuous navy background, lighter cards, smaller headings, and separate Find, Prepare, and Review views.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/muddshpe/evo-4-current-home.jpg" class="lightbox" data-gallery="evolution" title="Current version. Google sign-in, an engineering gear background, and the rename to Application &amp; Interview Prep."><img src="images/muddshpe/evo-4-current-home.jpg" class="img-fluid figure-img" alt="Current SHPE HMC Application and Interview Prep home page with the signed-in user, gear graphics, and cards for finding jobs, creating a prep plan, and saved plans."></a></p>
+<figcaption><strong>Current version.</strong> Google sign-in, an engineering gear background, and the rename to Application &amp; Interview Prep.</figcaption>
+</figure>
+</div>
+</div>
+<p>The redesign taught me that passing tests doesn’t mean a design fits what I want. I gave Claude Code more specific visual direction, using Linear as the main reference, and checked each revision by hand. Manual checks also caught horizontal scrolling on phones, which was fixed by reworking the header and plan tabs rather than hiding the overflow.</p>
+</section>
+<section id="incremental-ai-assisted-development" class="level3">
+<h3 class="anchored" data-anchor-id="incremental-ai-assisted-development">Incremental, AI-assisted development</h3>
+<p>Each feature was built on its own Git branch and merged into <code>main</code> through a pull request that I reviewed. Railway then deployed the update. I acted as product designer and developer: I defined the requirements, reviewed plans and code, tested changes, and decided what to build next from feedback.</p>
+<figure class="flow-diagram figure" aria-labelledby="workflow-caption">
+  <ol class="flow-steps">
+    <li class="flow-step"><span class="flow-tag tag-me">Me</span><strong>Define the feature</strong><span>Requirements and acceptance criteria</span></li>
+    <li class="flow-step"><span class="flow-tag tag-me">Me</span><span class="flow-tag tag-claude">Claude Code</span><strong>Plan</strong><span>Agree on an implementation plan before coding</span></li>
+    <li class="flow-step"><span class="flow-tag tag-git">Git</span><strong>Feature branch</strong><span>One branch per feature</span></li>
+    <li class="flow-step"><span class="flow-tag tag-claude">Claude Code</span><strong>Implement &amp; test</strong><span>Write code and run tests</span></li>
+    <li class="flow-step"><span class="flow-tag tag-me">Me</span><strong>Review the PR</strong><span>I review the implementation before merging</span></li>
+    <li class="flow-step"><span class="flow-tag tag-git">Railway</span><strong>Merge &amp; deploy</strong><span>Merge to <code>main</code> deploys the live app</span></li>
+    <li class="flow-step"><span class="flow-tag tag-pod">Pod</span><strong>Feedback</strong><span>Feeds into the next feature</span></li>
+  </ol>
+  <p class="flow-loop" aria-hidden="true"><i class="bi bi-arrow-repeat"></i> Repeat for each feature</p>
+  <figcaption id="workflow-caption">AI-assisted development workflow. I defined each feature, planned it with Claude Code, and reviewed every pull request myself; Claude Code handled implementation and testing. Features reached production through reviewed pull requests.</figcaption>
+</figure>
+<p>Plan reviews regularly caught problems before they reached production. Examples include blocking server-side request forgery in the link importer, stopping instructions hidden in a job posting from becoming “qualifications,” and preventing two simultaneous requests from saving duplicate plans.</p>
+<div class="milestones">
+<section id="milestones" class="level4 unlisted milestone-list">
+<h4 class="unlisted anchored" data-anchor-id="milestones">Milestones</h4>
+<ul>
+<li><strong>Nov 16:</strong> Core plan API, frontend, grounded AI plan generation, and PDF upload (PRs #1–#5).</li>
+<li><strong>Nov 30:</strong> Engineering job search, interface redesign, Google sign-in, and saved resumes.</li>
+<li><strong>Dec 1:</strong> Networking contacts, separate application and interview modes, and single and bulk job-link import.</li>
+<li><strong>Dec 2:</strong> Internship matching, convention directory and preparation, and mock interviews. Pod feedback session.</li>
+<li><strong>Dec 5:</strong> Spoken interview answers, more reliable uploads, and scanned-resume OCR.</li>
+<li><strong>Dec 6:</strong> Access restricted to HMC-managed accounts. The automated suite reached 1,453 passing tests.</li>
+</ul>
+</section>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/muddshpe/pull-requests.png" class="lightbox" data-gallery="process" title="Merged pull requests on GitHub, one per feature slice."><img src="images/muddshpe/pull-requests.png" class="img-fluid figure-img" alt="GitHub list of 23 closed pull requests, including Add internship matching, Add mock interview practice, Add reliable resume uploads with on-device OCR, and Restrict access to Harvey Mudd Google accounts."></a></p>
+<figcaption>Merged pull requests on GitHub, one per feature slice.</figcaption>
+</figure>
+</div>
+</div>
 <div class="tech-label">Technologies</div>
 <ul class="tech-pills">
-  <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>JavaScript</li><li>Railway</li><li>GitHub</li><li>Claude Code</li><li>ChatGPT</li>
+  <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>pypdf</li><li>JavaScript</li><li>Railway</li><li>Google OAuth</li><li>Glassroom</li><li>JSearch</li><li>Tavily</li><li>Tesseract.js</li><li>PDF.js</li><li>Web Speech API</li><li>GitHub</li><li>Claude Code</li>
 </ul>
+</section>
+</section>
+<section id="user-testing-and-feedback" class="level2">
+<h2 class="anchored" data-anchor-id="user-testing-and-feedback">User Testing and Feedback</h2>
+<section id="design-review" class="level3">
+<h3 class="anchored" data-anchor-id="design-review">Design review</h3>
+<div class="review-wrap">
+<div class="review-text">
+<p>Three classmates tested an early version. All three completed the main task, but two found the generated plan hard to read, especially on a phone, and one wanted clearer feedback while a plan was generating. Reviewers also suggested importing job descriptions from links. The discussion raised ideas for reusable resumes, convention preparation, and mock interview practice.</p>
+<p><strong>What changed:</strong></p>
+<ul>
+<li>Engineering job search, so students can pick a posting instead of copying its details.</li>
+<li>A redesign with separate views, a plan Overview with detail tabs, a loading indicator, and phone layout fixes.</li>
+<li>Single and bulk job-link importing.</li>
+<li>Later releases added saved resumes, convention preparation, and mock interviews.</li>
+</ul>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/muddshpe/design-review-notes.jpg" class="lightbox" data-gallery="process" title="My notes from the design review discussion."><img src="images/muddshpe/design-review-notes.jpg" class="img-fluid figure-img" alt="Handwritten notes on paper listing ideas such as separate screens, a high-level overview, tabs, saved resumes, job links, a loading bar, and mock interview practice."></a></p>
+<figcaption>My notes from the design review discussion.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="pod-feedback" class="level3">
+<h3 class="anchored" data-anchor-id="pod-feedback">Pod feedback</h3>
+<p>I presented the live app, a draft of this page, and a draft demo video to my ENGR 190BO pod. All three reviewers found the app easily from the portfolio, and two of the three completed the main task.</p>
+<div class="feedback-table" role="table" aria-label="Pod feedback and changes made">
+  <div class="fb-row fb-head" role="row">
+    <span role="columnheader">What reviewers raised</span>
+    <span role="columnheader">What I changed</span>
+  </div>
+  <div class="fb-row" role="row">
+    <span role="cell">The purpose needed clearer wording: explain SHPE and make the tagline specific.</span>
+    <span role="cell">Adopted <em>application and interview preparation</em> terminology in the app and on this page, with a new tagline and chapter introduction.</span>
+  </div>
+  <div class="fb-row" role="row">
+    <span role="cell">The development process needed more detail.</span>
+    <span role="cell">Added the design evolution, workflow, and milestones above.</span>
+  </div>
+  <div class="fb-row" role="row">
+    <span role="cell">The technology stack needed a better explanation.</span>
+    <span role="cell">Added the system architecture diagram below.</span>
+  </div>
+  <div class="fb-row" role="row">
+    <span role="cell">One reviewer could not upload a PDF resume.</span>
+    <span role="cell">Rebuilt uploads around one shared component, isolated PDF parsing with limits and error reference codes, and added OCR for scanned PDFs and images. The cause of the original failure was never conclusively identified.</span>
+  </div>
+  <div class="fb-row" role="row">
+    <span role="cell">Use Harvey Mudd-specific sign-in.</span>
+    <span role="cell">Sign-in now requires a verified HMC-managed Google account, enforced on the server.</span>
+  </div>
+  <div class="fb-row" role="row">
+    <span role="cell">The demo video needed narration and context.</span>
+    <span role="cell">A narrated version with an introduction is in progress.</span>
+  </div>
+</div>
+<p>Convention floor plans, another suggestion, are planned for closer to the next SHPE National Convention.</p>
+</section>
+</section>
+<section id="system-architecture" class="level2">
+<h2 class="anchored" data-anchor-id="system-architecture">System Architecture</h2>
+<figure class="arch-diagram figure" aria-labelledby="arch-caption">
+  <div class="arch-lanes">
+    <section class="arch-lane lane-browser" aria-label="Browser, client-side">
+      <h3 class="lane-title anchored"><i class="bi bi-laptop" aria-hidden="true"></i> Browser <span>client-side</span></h3>
+      <div class="arch-node"><strong>Student</strong><span>Signs in, uploads, practices</span></div>
+      <div class="arch-node"><strong>Frontend</strong><span>HTML, CSS, JavaScript</span></div>
+      <div class="arch-node"><strong>Local OCR</strong><span>Tesseract.js + PDF.js, self-hosted, runs on the device</span></div>
+      <div class="arch-node node-ext-edge"><strong>Speech recognition</strong><span>Web Speech API; the browser may send audio to its own speech service</span></div>
+    </section>
+    <div class="arch-link" aria-hidden="true"><span>HTTPS · resumes, OCR text, postings, answers</span><i class="bi bi-arrow-left-right link-h"></i><i class="bi bi-arrow-down-up link-v"></i></div>
+    <section class="arch-lane lane-server" aria-label="Server, hosted on Railway">
+      <h3 class="lane-title anchored"><i class="bi bi-hdd-stack" aria-hidden="true"></i> Server <span>Railway</span></h3>
+      <div class="arch-node"><strong>FastAPI backend</strong><span>Auth checks, PDF text extraction (pypdf), prompts, API calls</span></div>
+      <div class="arch-node"><strong>PostgreSQL</strong><span>Accounts, resumes, preparation plans, postings, matches, convention prep, mock interview history</span></div>
+    </section>
+    <div class="arch-link" aria-hidden="true"><span>API requests</span><i class="bi bi-arrow-left-right link-h"></i><i class="bi bi-arrow-down-up link-v"></i></div>
+    <section class="arch-lane lane-external" aria-label="External services">
+      <h3 class="lane-title anchored"><i class="bi bi-cloud" aria-hidden="true"></i> External services</h3>
+      <div class="arch-node"><strong>Google OAuth</strong><span>Sign-in, HMC accounts only</span></div>
+      <div class="arch-node"><strong>Glassroom</strong><span>LLM API gateway for preparation and feedback</span></div>
+      <div class="arch-node"><strong>JSearch</strong><span>Internship search</span></div>
+      <div class="arch-node"><strong>Tavily</strong><span>Company research and networking</span></div>
+    </section>
+  </div>
+  <figcaption id="arch-caption">How muddSHPE's components connect. Standard PDFs are parsed on the server with pypdf; OCR for scanned PDFs and images runs entirely in the browser. Spoken answers are transcribed by the browser's speech recognition, which may use an external speech service. The FastAPI server on Railway handles sign-in through Google OAuth, stores data in PostgreSQL, and calls Glassroom, JSearch, and Tavily.</figcaption>
+</figure>
+<p><strong>Data flow:</strong> a student signs in with an HMC Google account through Google OAuth. Standard PDF resumes are sent to the FastAPI backend, which extracts their text with pypdf. Scanned PDFs and images are read in the browser with Tesseract.js and PDF.js, and only the recognized text is sent. The student then picks a posting from internship search, saved postings, an imported URL, or a pasted description. The backend builds a prompt grounded in both documents, sends it through Glassroom, and returns the personalized preparation to the frontend. PostgreSQL stores accounts, saved resumes, preparation plans, postings, internship matching results, convention preparation, and mock interview history. Internship discovery and networking add results from JSearch and Tavily.</p>
 </section>
 <section id="responsible-ai" class="level2">
 <h2 class="anchored" data-anchor-id="responsible-ai">Responsible AI</h2>
 <div class="ai-panel">
-<p>The platform emphasizes evidence-based recommendations grounded in students’ resumes, job descriptions, and sourced company information.</p>
-<p>AI-generated feedback supports preparation rather than predicting hiring outcomes or replacing independent judgment.</p>
+<p><strong>Grounded, not trusted.</strong> The AI is told to use only the student’s material, and the server also checks every evidence quote against the resume and posting, dropping anything that doesn’t match. Missing qualifications are shown as gaps to clarify, never filled in.</p>
+<p><strong>No hiring predictions.</strong> Internship matches use qualitative fit labels instead of numerical scores, and mock interview scores are labeled as practice assessments. Matching quotes doesn’t guarantee that an AI interpretation is accurate, so students are asked to check suggestions against their own experience.</p>
+<p><strong>Privacy.</strong> Scanned-resume OCR runs on the device, uploaded files aren’t saved, and muddSHPE never receives or stores interview audio, only the transcript a student chooses to submit. Access is limited to HMC-managed accounts.</p>
 </div>
 </section>
 <section id="future-development" class="level2">
 <h2 class="anchored" data-anchor-id="future-development">Future Development</h2>
-<p>muddSHPE is under active development. Planned next steps include:</p>
 <ul>
-<li>Voice-based mock interview practice.</li>
-<li>Scanned resume and image support.</li>
-<li>Harvey Mudd-specific account access.</li>
 <li>Continued usability and reliability improvements.</li>
+<li>Convention-specific floor plans, booth locations, schedules, and networking tools.</li>
+<li>Improved speech transcription reliability.</li>
 </ul>
+</section>
+<section id="about-the-developer" class="level2">
+<h2 class="anchored" data-anchor-id="about-the-developer">About the Developer</h2>
+<div class="dev-card">
+  <img src="images/headshot.jpg" alt="Headshot of William Ortega">
+  <div>
+    <h3 class="anchored">William Ortega</h3>
+    <p>Engineering student at Harvey Mudd College (B.S. 2028) and co-founder and co-president of the college's SHPE chapter. My engineering work focuses on propulsion, fluid dynamics, and aerospace hardware, and I built muddSHPE for ENGR 190BO to support my chapter's members.</p>
+    <p class="dev-links"><a href="resume.html">Resume</a> · <a href="leadership.html">Leadership</a> · <a href="https://github.com/william-ort" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</div>
 
 
+<div class="hidden" aria-hidden="true">
+<div class="glightbox-desc lightbox-desc-1">
+<p>Create a prep plan: resume upload, saved resumes, and pasted experience.</p>
+</div>
+<div class="glightbox-desc lightbox-desc-2">
+<p>Application prep overview with next actions, gaps to clarify, and evidence labels.</p>
+</div>
+<div class="glightbox-desc lightbox-desc-3">
+<p>Mock interview question tied to a resume quote, answered by speaking.</p>
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -734,6 +969,38 @@ document.addEventListener("DOMContentLoaded", function () {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
