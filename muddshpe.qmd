@@ -308,3 +308,5 @@ Convention floor plans, another suggestion, are planned for closer to the next S
   </div>
 </div>
 ```
+
+[[Privacy Policy](muddshpe-privacy.html) · [Terms of Service](muddshpe-terms.html)]{.legal-links}

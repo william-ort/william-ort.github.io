@@ -1,0 +1,103 @@
+---
+pagetitle: "muddSHPE Privacy Policy"
+title: "muddSHPE Privacy Policy"
+description: "How the muddSHPE application collects, uses, and protects information."
+toc: true
+---
+
+::: {.legal-meta}
+**Effective date:** December 7, 2026 · **Maintainer:** William Ortega · [wortega@g.hmc.edu](mailto:wortega@g.hmc.edu)
+
+[← Back to the muddSHPE project page](muddshpe.html) · [Terms of Service](muddshpe-terms.html)
+:::
+
+## 1. Overview
+
+muddSHPE ([muddshpe-production.up.railway.app](https://muddshpe-production.up.railway.app/)) is a student-developed web application that supports internship applications and interview preparation. William Ortega built and maintains it for members of the Harvey Mudd College community.
+
+muddSHPE is an independent student project. It is not officially operated or endorsed by Harvey Mudd College or by the Society of Hispanic Professional Engineers (SHPE National).
+
+This policy explains what information muddSHPE collects, how it is used, and the choices you have.
+
+## 2. Information collected
+
+Depending on the features you use, muddSHPE collects:
+
+- **Google account information:** your Google account identifier, name, email address, and institutional domain, as applicable.
+- **Resume text and job descriptions** that you upload, paste, import, or select.
+- **Saved preparation plans and internship postings.**
+- **Internship matching results.**
+- **Convention preparation**, including the companies you select and the preparation generated for them.
+- **Mock interview answers, transcripts, and feedback.**
+- **Session cookies and limited operational diagnostics**, used to keep you signed in, protect your account, and investigate errors.
+
+## 3. Google authentication
+
+muddSHPE uses Google sign-in for authentication, account identification, and checking institutional eligibility.
+
+Access is restricted to verified Harvey Mudd College–managed Google Workspace accounts.
+
+muddSHPE does not request access to your Gmail, Google Drive, Google Calendar, or other personal Google files.
+
+## 4. Use of information
+
+Information is used to:
+
+- Authenticate you and confirm that your account is eligible.
+- Personalize application, interview, and convention preparation.
+- Generate AI feedback on mock interview answers.
+- Save your progress, such as resumes, postings, plans, matches, and interview sessions.
+- Maintain security, including ownership checks and rate limits.
+- Operate, troubleshoot, and improve the application.
+
+Google user data is not sold and is not used for advertising.
+
+## 5. External services
+
+muddSHPE relies on the following services to operate:
+
+| Service | Role | Information involved |
+|---|---|---|
+| **Google OAuth** | Sign-in and eligibility checks | Your Google account identifier, name, email address, and domain |
+| **Railway and PostgreSQL** | Application hosting and data storage | The information described in Section 2 |
+| **Glassroom** | AI-generated preparation and interview feedback | Relevant resume text, job descriptions, and interview answers, sent when you request AI-generated preparation or feedback |
+| **JSearch** | Internship discovery | The search terms and filters you choose |
+| **Tavily** | Company research and professional networking suggestions | Company names and related search queries |
+
+Company research gathered through Tavily describes organizations, not individual users, and may be reused across users to limit repeated requests. Your personalized preparation remains private to your account.
+
+Each provider processes information under its own terms and policies. muddSHPE does not control how these providers retain or use the information they receive.
+
+## 6. Resume files and voice recordings
+
+**Resume files.** Text from standard PDF resumes is extracted on the muddSHPE server. Scanned PDFs and resume images are processed with optical character recognition (OCR) locally in your browser, and only the recognized text is used. You can review and edit extracted text before using it.
+
+muddSHPE does not permanently store original resume files. Saved resumes are stored as text.
+
+**Voice recordings.** When you answer a mock interview question by speaking, the recording is held temporarily in your browser's memory for playback. With your consent, your browser may use an external speech recognition service, such as one operated by the browser's maker, to produce a transcript.
+
+muddSHPE does not receive or permanently store raw audio. Transcripts you submit, and the feedback generated for them, may be saved to your interview history.
+
+## 7. Security and retention
+
+**Security.** muddSHPE uses authenticated access, server-side account ownership checks so that users can access only their own saved information, and HTTPS connections. No system can guarantee absolute security, and muddSHPE does not claim to.
+
+**Retention.** Saved information is kept for as long as it is needed to provide the application's features, such as reopening saved plans or interview sessions. You can delete supported saved items, including resumes, postings, preparation plans, matching runs, and interview sessions, from within the application.
+
+Former users, and anyone who wants their account and associated information deleted completely, can contact the maintainer at [wortega@g.hmc.edu](mailto:wortega@g.hmc.edu). Complete account deletion is handled manually on request.
+
+## 8. Your choices
+
+You can:
+
+- Review and correct extracted resume text before using it.
+- Answer mock interview questions by typing instead of speaking.
+- Delete supported saved items within the application.
+- Revoke muddSHPE's access to your Google account at any time through your [Google Account third-party connections settings](https://myaccount.google.com/connections).
+- Request complete account deletion by contacting the maintainer.
+
+## 9. Policy updates and contact
+
+This policy may be updated as muddSHPE changes. Updates will be posted on this page with a new effective date.
+
+For questions about this policy or your information, contact **William Ortega** at [wortega@g.hmc.edu](mailto:wortega@g.hmc.edu).

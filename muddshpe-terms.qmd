@@ -1,0 +1,80 @@
+---
+pagetitle: "muddSHPE Terms of Service"
+title: "muddSHPE Terms of Service"
+description: "Terms for using the muddSHPE application."
+toc: true
+---
+
+::: {.legal-meta}
+**Effective date:** December 7, 2026 · **Maintainer:** William Ortega · [wortega@g.hmc.edu](mailto:wortega@g.hmc.edu)
+
+[← Back to the muddSHPE project page](muddshpe.html) · [Privacy Policy](muddshpe-privacy.html)
+:::
+
+## 1. Acceptance of terms
+
+These terms apply to your use of muddSHPE ([muddshpe-production.up.railway.app](https://muddshpe-production.up.railway.app/)), a student-developed application for internship application and interview preparation. By signing in or using muddSHPE, you agree to these terms and to the [Privacy Policy](muddshpe-privacy.html). If you do not agree, do not use the application.
+
+muddSHPE is an independent student project maintained by William Ortega. It is not officially operated or endorsed by Harvey Mudd College or by the Society of Hispanic Professional Engineers (SHPE National).
+
+## 2. Eligibility
+
+muddSHPE is available only to users who sign in with a verified Harvey Mudd College–managed Google Workspace account. Eligibility is based on the account, not on enrollment status.
+
+## 3. Purpose
+
+muddSHPE is provided for educational and career preparation purposes. It helps you organize internship postings, prepare application materials, research companies, get ready for conventions, and practice interviews.
+
+## 4. Your responsibilities
+
+When using muddSHPE, you agree to:
+
+- Provide information that is yours or that you have the right to use.
+- Review AI-generated suggestions before relying on them, and make sure anything you submit to an employer accurately represents your own experience.
+- Keep your Google account secure and not share access to your muddSHPE account.
+- Use the application in a way that is lawful and respectful of others, including people suggested as networking contacts.
+
+## 5. Prohibited activities
+
+You may not:
+
+- Access or attempt to access another user's account or information, or any part of the service you are not authorized to use.
+- Impersonate another person or misrepresent your affiliation.
+- Use bots, scripts, or other automated means to send requests, scrape data, or otherwise abuse the service.
+- Bypass, disable, or interfere with rate limits, access restrictions, or other security features.
+- Upload malicious content or attempt to manipulate the application's AI features to produce misleading results.
+- Use the application in a way that disrupts it for others.
+
+## 6. Your content
+
+You keep ownership of the resume content, job descriptions, interview answers, and other material you submit. You allow muddSHPE to store and process that content, including sending it to the external services described in the [Privacy Policy](muddshpe-privacy.html), only as needed to provide the application's features to you.
+
+## 7. AI-generated content
+
+muddSHPE uses AI to generate preparation plans, internship recommendations, convention preparation, practice questions, and interview feedback. AI-generated content can be incomplete, inaccurate, or out of date, even when it is linked to quotes from your resume or a job posting. Practice scores are AI assessments meant to help you improve, not objective measurements. Use your own judgment and verify important information, especially technical content and company details.
+
+## 8. No guarantees
+
+muddSHPE does not guarantee employment, interviews, offers, or the success of any application. It also does not guarantee the accuracy, completeness, or suitability of any generated recommendation, match, or piece of feedback.
+
+## 9. Third-party services and job postings
+
+muddSHPE relies on third-party services, including Google, Railway, Glassroom, JSearch, and Tavily, and may display or link to job postings, company websites, and public profiles operated by others. muddSHPE does not control and is not responsible for third-party content, including whether a posting is accurate, still open, or legitimate. Your use of third-party websites is governed by their own terms.
+
+## 10. Availability and changes to the service
+
+muddSHPE is a student project and may be unavailable at times, including for maintenance. Features may be added, changed, limited, or removed, and the service may be discontinued. Usage limits may apply to features that rely on external services.
+
+## 11. Account restrictions and termination
+
+The maintainer may restrict, suspend, or end access to muddSHPE for any user who violates these terms, misuses the service, or no longer meets the eligibility requirements. You can stop using muddSHPE at any time and request account deletion as described in the [Privacy Policy](muddshpe-privacy.html).
+
+## 12. Limitation of liability
+
+To the extent permitted by applicable law, muddSHPE is provided "as is" and "as available," without warranties of any kind. To the extent permitted by applicable law, the maintainer is not liable for indirect, incidental, or consequential damages, or for any loss of data or opportunities, arising from your use of or inability to use muddSHPE. Nothing in these terms limits rights that cannot be limited under applicable law.
+
+## 13. Changes to these terms and contact
+
+These terms may be updated as muddSHPE changes. Updates will be posted on this page with a new effective date. Continuing to use muddSHPE after an update means you accept the revised terms.
+
+For questions about these terms, contact **William Ortega** at [wortega@g.hmc.edu](mailto:wortega@g.hmc.edu).
