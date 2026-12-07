@@ -28,11 +28,11 @@ lightbox: auto
 
 ```{=html}
 <div class="demo-embed">
-  <iframe src="https://www.youtube.com/embed/BQeZxx2g2tc?rel=0" title="muddSHPE demo video" loading="lazy"
+  <iframe src="https://www.youtube.com/embed/zNdQ9pVIo-0?rel=0" title="muddSHPE narrated demo video" loading="lazy"
     allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<p class="demo-link"><a href="https://youtu.be/BQeZxx2g2tc" target="_blank" rel="noopener"><i class="bi bi-youtube" aria-hidden="true"></i> Watch on YouTube</a></p>
+<p class="demo-link"><a href="https://youtu.be/zNdQ9pVIo-0" target="_blank" rel="noopener"><i class="bi bi-youtube" aria-hidden="true"></i> Watch on YouTube</a></p>
 ```
 
 ## Problem and Intended Users
@@ -240,7 +240,7 @@ I presented the live app, a draft of this page, and a draft demo video to my ENG
   </div>
   <div class="fb-row" role="row">
     <span role="cell">The demo video needed narration and context.</span>
-    <span role="cell">A narrated version with an introduction is in progress.</span>
+    <span role="cell">Replaced the draft with a narrated demo video (above).</span>
   </div>
 </div>
 ```
