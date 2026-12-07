@@ -28,6 +28,104 @@
     "text": "Harvey Mudd College — Experimental Engineering | Spring 2026 | Team of 4\n\n\n\nOur team (Team 45) presenting the AUV at the E80 poster session.\n\n\n\n\n\nAs part of Harvey Mudd College’s Experimental Engineering course, my team designed, built, and deployed an autonomous underwater vehicle (AUV) to investigate how visible light changes with depth in coastal waters.\nThe system measured:\n\nSpectral light intensity using an RGB sensor\nWater pressure for depth estimation\nWater temperature\nDepth-resolved sensor data during autonomous dives\n\nThe vehicle was deployed off Dana Point, California, where we collected measurements to approximately 3 m depth.\n\n\n\nThe AUV used a PVC structural frame containing its propulsion system, electronics enclosure, sensors, and data-acquisition hardware.\n\n\n\nThe completed AUV.\n\n\nThe sensing system included:\n\nTCS34725 RGB sensor for visible-light measurements\nMPX5700 pressure sensor for depth estimation\nNTC thermistor for temperature measurement\nTeensy 4.1 microcontroller\nmicroSD storage for synchronized experimental data\n\nThe vehicle used motor-driven vertical motion and proportional feedback control to autonomously reach commanded depths.\n\n\n\nMy work on the project included:\n\nDesigning and assembling portions of the AUV mechanical structure and motor system\nDesigning and soldering sensor and data-acquisition circuitry\nIntegrating pressure, temperature, and RGB sensors with a Teensy 4.1\nDeveloping pressure-sensor signal-conditioning circuitry\nCalibrating sensor voltage to water depth\nImplementing and testing proportional depth control\nDebugging electrical noise and sensor interference during motor operation\nSupporting field deployment and experimental data collection\nProcessing experimental data in MATLAB\n\n\n\n\nThe MPX5700 pressure sensor required signal conditioning before its output could be measured effectively by the Teensy’s ADC.\nI designed a two-stage MCP6002 op-amp circuit with a gain of approximately 6.87 to scale and offset the pressure-sensor output into the Teensy’s usable 0.3–3.3 V ADC range.\nThis prevented signal clipping while improving measurement resolution.\nThe pressure sensor was then calibrated in water using a linear voltage-to-depth relationship.\n\n\n\nThe AUV used proportional feedback control to reach commanded depths.\nPressure measurements were converted to estimated depth, and the resulting error was used to command the vertical motors.\nDuring testing, we observed electrical interference in sensor measurements while the motors were operating. To isolate the source, we performed dedicated motor-off testing and modified the measurement sequence so that sensor readings were collected during motors-off holds.\nThis improved measurement reliability during depth-controlled operation.\n\n\n\nExperimental data were processed in MATLAB.\nThe analysis included:\n\nSensor calibration\nDepth reconstruction from pressure measurements\nPer-channel RGB calibration\nSurface-reference normalization\nBeer–Lambert-based transmission analysis\nComparison of red, green, and blue attenuation with depth\n\nDuring field testing, measurements showed more than 80% loss of surface light by approximately 3 m depth, with the red channel attenuating most rapidly.\n\n\n\nThe complete experimental design, analysis, results, and discussion are available in the project report.\nView Final Report"
   },
   {
+    "objectID": "muddshpe-terms.html",
+    "href": "muddshpe-terms.html",
+    "title": "muddSHPE Terms of Service",
+    "section": "",
+    "text": "Effective date: December 7, 2026 · Maintainer: William Ortega · wortega@g.hmc.edu\n← Back to the muddSHPE project page · Privacy Policy"
+  },
+  {
+    "objectID": "muddshpe-terms.html#acceptance-of-terms",
+    "href": "muddshpe-terms.html#acceptance-of-terms",
+    "title": "muddSHPE Terms of Service",
+    "section": "1. Acceptance of terms",
+    "text": "1. Acceptance of terms\nThese terms apply to your use of muddSHPE (muddshpe-production.up.railway.app), a student-developed application for internship application and interview preparation. By signing in or using muddSHPE, you agree to these terms and to the Privacy Policy. If you do not agree, do not use the application.\nmuddSHPE is an independent student project maintained by William Ortega. It is not officially operated or endorsed by Harvey Mudd College or by the Society of Hispanic Professional Engineers (SHPE National)."
+  },
+  {
+    "objectID": "muddshpe-terms.html#eligibility",
+    "href": "muddshpe-terms.html#eligibility",
+    "title": "muddSHPE Terms of Service",
+    "section": "2. Eligibility",
+    "text": "2. Eligibility\nmuddSHPE is available only to users who sign in with a verified Harvey Mudd College–managed Google Workspace account. Eligibility is based on the account, not on enrollment status."
+  },
+  {
+    "objectID": "muddshpe-terms.html#purpose",
+    "href": "muddshpe-terms.html#purpose",
+    "title": "muddSHPE Terms of Service",
+    "section": "3. Purpose",
+    "text": "3. Purpose\nmuddSHPE is provided for educational and career preparation purposes. It helps you organize internship postings, prepare application materials, research companies, get ready for conventions, and practice interviews."
+  },
+  {
+    "objectID": "muddshpe-terms.html#your-responsibilities",
+    "href": "muddshpe-terms.html#your-responsibilities",
+    "title": "muddSHPE Terms of Service",
+    "section": "4. Your responsibilities",
+    "text": "4. Your responsibilities\nWhen using muddSHPE, you agree to:\n\nProvide information that is yours or that you have the right to use.\nReview AI-generated suggestions before relying on them, and make sure anything you submit to an employer accurately represents your own experience.\nKeep your Google account secure and not share access to your muddSHPE account.\nUse the application in a way that is lawful and respectful of others, including people suggested as networking contacts."
+  },
+  {
+    "objectID": "muddshpe-terms.html#prohibited-activities",
+    "href": "muddshpe-terms.html#prohibited-activities",
+    "title": "muddSHPE Terms of Service",
+    "section": "5. Prohibited activities",
+    "text": "5. Prohibited activities\nYou may not:\n\nAccess or attempt to access another user’s account or information, or any part of the service you are not authorized to use.\nImpersonate another person or misrepresent your affiliation.\nUse bots, scripts, or other automated means to send requests, scrape data, or otherwise abuse the service.\nBypass, disable, or interfere with rate limits, access restrictions, or other security features.\nUpload malicious content or attempt to manipulate the application’s AI features to produce misleading results.\nUse the application in a way that disrupts it for others."
+  },
+  {
+    "objectID": "muddshpe-terms.html#your-content",
+    "href": "muddshpe-terms.html#your-content",
+    "title": "muddSHPE Terms of Service",
+    "section": "6. Your content",
+    "text": "6. Your content\nYou keep ownership of the resume content, job descriptions, interview answers, and other material you submit. You allow muddSHPE to store and process that content, including sending it to the external services described in the Privacy Policy, only as needed to provide the application’s features to you."
+  },
+  {
+    "objectID": "muddshpe-terms.html#ai-generated-content",
+    "href": "muddshpe-terms.html#ai-generated-content",
+    "title": "muddSHPE Terms of Service",
+    "section": "7. AI-generated content",
+    "text": "7. AI-generated content\nmuddSHPE uses AI to generate preparation plans, internship recommendations, convention preparation, practice questions, and interview feedback. AI-generated content can be incomplete, inaccurate, or out of date, even when it is linked to quotes from your resume or a job posting. Practice scores are AI assessments meant to help you improve, not objective measurements. Use your own judgment and verify important information, especially technical content and company details."
+  },
+  {
+    "objectID": "muddshpe-terms.html#no-guarantees",
+    "href": "muddshpe-terms.html#no-guarantees",
+    "title": "muddSHPE Terms of Service",
+    "section": "8. No guarantees",
+    "text": "8. No guarantees\nmuddSHPE does not guarantee employment, interviews, offers, or the success of any application. It also does not guarantee the accuracy, completeness, or suitability of any generated recommendation, match, or piece of feedback."
+  },
+  {
+    "objectID": "muddshpe-terms.html#third-party-services-and-job-postings",
+    "href": "muddshpe-terms.html#third-party-services-and-job-postings",
+    "title": "muddSHPE Terms of Service",
+    "section": "9. Third-party services and job postings",
+    "text": "9. Third-party services and job postings\nmuddSHPE relies on third-party services, including Google, Railway, Glassroom, JSearch, and Tavily, and may display or link to job postings, company websites, and public profiles operated by others. muddSHPE does not control and is not responsible for third-party content, including whether a posting is accurate, still open, or legitimate. Your use of third-party websites is governed by their own terms."
+  },
+  {
+    "objectID": "muddshpe-terms.html#availability-and-changes-to-the-service",
+    "href": "muddshpe-terms.html#availability-and-changes-to-the-service",
+    "title": "muddSHPE Terms of Service",
+    "section": "10. Availability and changes to the service",
+    "text": "10. Availability and changes to the service\nmuddSHPE is a student project and may be unavailable at times, including for maintenance. Features may be added, changed, limited, or removed, and the service may be discontinued. Usage limits may apply to features that rely on external services."
+  },
+  {
+    "objectID": "muddshpe-terms.html#account-restrictions-and-termination",
+    "href": "muddshpe-terms.html#account-restrictions-and-termination",
+    "title": "muddSHPE Terms of Service",
+    "section": "11. Account restrictions and termination",
+    "text": "11. Account restrictions and termination\nThe maintainer may restrict, suspend, or end access to muddSHPE for any user who violates these terms, misuses the service, or no longer meets the eligibility requirements. You can stop using muddSHPE at any time and request account deletion as described in the Privacy Policy."
+  },
+  {
+    "objectID": "muddshpe-terms.html#limitation-of-liability",
+    "href": "muddshpe-terms.html#limitation-of-liability",
+    "title": "muddSHPE Terms of Service",
+    "section": "12. Limitation of liability",
+    "text": "12. Limitation of liability\nTo the extent permitted by applicable law, muddSHPE is provided “as is” and “as available,” without warranties of any kind. To the extent permitted by applicable law, the maintainer is not liable for indirect, incidental, or consequential damages, or for any loss of data or opportunities, arising from your use of or inability to use muddSHPE. Nothing in these terms limits rights that cannot be limited under applicable law."
+  },
+  {
+    "objectID": "muddshpe-terms.html#changes-to-these-terms-and-contact",
+    "href": "muddshpe-terms.html#changes-to-these-terms-and-contact",
+    "title": "muddSHPE Terms of Service",
+    "section": "13. Changes to these terms and contact",
+    "text": "13. Changes to these terms and contact\nThese terms may be updated as muddSHPE changes. Updates will be posted on this page with a new effective date. Continuing to use muddSHPE after an update means you accept the revised terms.\nFor questions about these terms, contact William Ortega at wortega@g.hmc.edu."
+  },
+  {
     "objectID": "leadership.html",
     "href": "leadership.html",
     "title": "Leadership",
@@ -89,6 +187,76 @@
     "title": "William Ortega",
     "section": "Featured Work",
     "text": "Featured Work\n\n  \n    \n    \n      Research\n      Flapping-Fin Propulsion\n      Built an 80/20 laser frame and a milled fin mount, ran 100+ force and PIV trials, and co-authored an APS DFD 2026 poster.\n    \n  \n  \n    \n    \n      Rocketry\n      Competition Rocket Canards\n      Sized canards to keep stability above 1.2 calibers and set up Ansys CFD for the flight controller.\n    \n  \n  \n    \n    \n      Class Project\n      Autonomous Underwater Vehicle\n      Custom sensor board and depth control; measured &gt;80% light loss by 3 m off Dana Point.\n    \n  \n  \n    \n    \n      Client Design\n      Mobile Lectern\n      A $24 collapsible lectern for a professor client that sets up in 1.6 s and holds over 12 lb.\n    \n  \n  \n    \n    \n      Manufacturing\n      Machinist's Hammer\n      Machined from raw steel and nylon to ±0.001 in. on manual mills and lathes.\n    \n  \n  \n    \n    \n      Leadership\n      SHPE Harvey Mudd\n      Co-founded the chapter, grew it to 52 students, and secured $10K for the 2026 National Convention."
+  },
+  {
+    "objectID": "muddshpe-privacy.html",
+    "href": "muddshpe-privacy.html",
+    "title": "muddSHPE Privacy Policy",
+    "section": "",
+    "text": "Effective date: December 7, 2026 · Maintainer: William Ortega · wortega@g.hmc.edu\n← Back to the muddSHPE project page · Terms of Service"
+  },
+  {
+    "objectID": "muddshpe-privacy.html#overview",
+    "href": "muddshpe-privacy.html#overview",
+    "title": "muddSHPE Privacy Policy",
+    "section": "1. Overview",
+    "text": "1. Overview\nmuddSHPE (muddshpe-production.up.railway.app) is a student-developed web application that supports internship applications and interview preparation. William Ortega built and maintains it for members of the Harvey Mudd College community.\nmuddSHPE is an independent student project. It is not officially operated or endorsed by Harvey Mudd College or by the Society of Hispanic Professional Engineers (SHPE National).\nThis policy explains what information muddSHPE collects, how it is used, and the choices you have."
+  },
+  {
+    "objectID": "muddshpe-privacy.html#information-collected",
+    "href": "muddshpe-privacy.html#information-collected",
+    "title": "muddSHPE Privacy Policy",
+    "section": "2. Information collected",
+    "text": "2. Information collected\nDepending on the features you use, muddSHPE collects:\n\nGoogle account information: your Google account identifier, name, email address, and institutional domain, as applicable.\nResume text and job descriptions that you upload, paste, import, or select.\nSaved preparation plans and internship postings.\nInternship matching results.\nConvention preparation, including the companies you select and the preparation generated for them.\nMock interview answers, transcripts, and feedback.\nSession cookies and limited operational diagnostics, used to keep you signed in, protect your account, and investigate errors."
+  },
+  {
+    "objectID": "muddshpe-privacy.html#google-authentication",
+    "href": "muddshpe-privacy.html#google-authentication",
+    "title": "muddSHPE Privacy Policy",
+    "section": "3. Google authentication",
+    "text": "3. Google authentication\nmuddSHPE uses Google sign-in for authentication, account identification, and checking institutional eligibility.\nAccess is restricted to verified Harvey Mudd College–managed Google Workspace accounts.\nmuddSHPE does not request access to your Gmail, Google Drive, Google Calendar, or other personal Google files."
+  },
+  {
+    "objectID": "muddshpe-privacy.html#use-of-information",
+    "href": "muddshpe-privacy.html#use-of-information",
+    "title": "muddSHPE Privacy Policy",
+    "section": "4. Use of information",
+    "text": "4. Use of information\nInformation is used to:\n\nAuthenticate you and confirm that your account is eligible.\nPersonalize application, interview, and convention preparation.\nGenerate AI feedback on mock interview answers.\nSave your progress, such as resumes, postings, plans, matches, and interview sessions.\nMaintain security, including ownership checks and rate limits.\nOperate, troubleshoot, and improve the application.\n\nGoogle user data is not sold and is not used for advertising."
+  },
+  {
+    "objectID": "muddshpe-privacy.html#external-services",
+    "href": "muddshpe-privacy.html#external-services",
+    "title": "muddSHPE Privacy Policy",
+    "section": "5. External services",
+    "text": "5. External services\nmuddSHPE relies on the following services to operate:\n\n\n\n\n\n\n\n\nService\nRole\nInformation involved\n\n\n\n\nGoogle OAuth\nSign-in and eligibility checks\nYour Google account identifier, name, email address, and domain\n\n\nRailway and PostgreSQL\nApplication hosting and data storage\nThe information described in Section 2\n\n\nGlassroom\nAI-generated preparation and interview feedback\nRelevant resume text, job descriptions, and interview answers, sent when you request AI-generated preparation or feedback\n\n\nJSearch\nInternship discovery\nThe search terms and filters you choose\n\n\nTavily\nCompany research and professional networking suggestions\nCompany names and related search queries\n\n\n\nCompany research gathered through Tavily describes organizations, not individual users, and may be reused across users to limit repeated requests. Your personalized preparation remains private to your account.\nEach provider processes information under its own terms and policies. muddSHPE does not control how these providers retain or use the information they receive."
+  },
+  {
+    "objectID": "muddshpe-privacy.html#resume-files-and-voice-recordings",
+    "href": "muddshpe-privacy.html#resume-files-and-voice-recordings",
+    "title": "muddSHPE Privacy Policy",
+    "section": "6. Resume files and voice recordings",
+    "text": "6. Resume files and voice recordings\nResume files. Text from standard PDF resumes is extracted on the muddSHPE server. Scanned PDFs and resume images are processed with optical character recognition (OCR) locally in your browser, and only the recognized text is used. You can review and edit extracted text before using it.\nmuddSHPE does not permanently store original resume files. Saved resumes are stored as text.\nVoice recordings. When you answer a mock interview question by speaking, the recording is held temporarily in your browser’s memory for playback. With your consent, your browser may use an external speech recognition service, such as one operated by the browser’s maker, to produce a transcript.\nmuddSHPE does not receive or permanently store raw audio. Transcripts you submit, and the feedback generated for them, may be saved to your interview history."
+  },
+  {
+    "objectID": "muddshpe-privacy.html#security-and-retention",
+    "href": "muddshpe-privacy.html#security-and-retention",
+    "title": "muddSHPE Privacy Policy",
+    "section": "7. Security and retention",
+    "text": "7. Security and retention\nSecurity. muddSHPE uses authenticated access, server-side account ownership checks so that users can access only their own saved information, and HTTPS connections. No system can guarantee absolute security, and muddSHPE does not claim to.\nRetention. Saved information is kept for as long as it is needed to provide the application’s features, such as reopening saved plans or interview sessions. You can delete supported saved items, including resumes, postings, preparation plans, matching runs, and interview sessions, from within the application.\nFormer users, and anyone who wants their account and associated information deleted completely, can contact the maintainer at wortega@g.hmc.edu. Complete account deletion is handled manually on request."
+  },
+  {
+    "objectID": "muddshpe-privacy.html#your-choices",
+    "href": "muddshpe-privacy.html#your-choices",
+    "title": "muddSHPE Privacy Policy",
+    "section": "8. Your choices",
+    "text": "8. Your choices\nYou can:\n\nReview and correct extracted resume text before using it.\nAnswer mock interview questions by typing instead of speaking.\nDelete supported saved items within the application.\nRevoke muddSHPE’s access to your Google account at any time through your Google Account third-party connections settings.\nRequest complete account deletion by contacting the maintainer."
+  },
+  {
+    "objectID": "muddshpe-privacy.html#policy-updates-and-contact",
+    "href": "muddshpe-privacy.html#policy-updates-and-contact",
+    "title": "muddSHPE Privacy Policy",
+    "section": "9. Policy updates and contact",
+    "text": "9. Policy updates and contact\nThis policy may be updated as muddSHPE changes. Updates will be posted on this page with a new effective date.\nFor questions about this policy or your information, contact William Ortega at wortega@g.hmc.edu."
   },
   {
     "objectID": "muddshpe.html",
@@ -165,7 +333,7 @@
     "href": "muddshpe.html#about-the-developer",
     "title": "muddSHPE",
     "section": "About the Developer",
-    "text": "About the Developer\n\n  \n  \n    William Ortega\n    Engineering student at Harvey Mudd College (B.S. 2028) and co-founder and co-president of the college's SHPE chapter. My engineering work focuses on propulsion, fluid dynamics, and aerospace hardware, and I built muddSHPE for ENGR 190BO to support my chapter's members.\n    Resume · Leadership · GitHub\n  \n\n\n\n\n\nCreate a prep plan: resume upload, saved resumes, and pasted experience.\n\n\nApplication prep overview with next actions, gaps to clarify, and evidence labels.\n\n\nMock interview question tied to a resume quote, answered by speaking."
+    "text": "About the Developer\n\n  \n  \n    William Ortega\n    Engineering student at Harvey Mudd College (B.S. 2028) and co-founder and co-president of the college's SHPE chapter. My engineering work focuses on propulsion, fluid dynamics, and aerospace hardware, and I built muddSHPE for ENGR 190BO to support my chapter's members.\n    Resume · Leadership · GitHub\n  \n\nPrivacy Policy · Terms of Service\n\n\n\n\nCreate a prep plan: resume upload, saved resumes, and pasted experience.\n\n\nApplication prep overview with next actions, gaps to clarify, and evidence labels.\n\n\nMock interview question tied to a resume quote, answered by speaking."
   },
   {
     "objectID": "research.html",
