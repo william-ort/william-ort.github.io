@@ -145,7 +145,9 @@ Before any code was written, I set the project's scope and rules for Claude Code
 
 ![**Revised direction.** A continuous navy background, lighter cards, smaller headings, and separate Find, Prepare, and Review views.](images/muddshpe/evo-3-revised-redesign.jpg){.lightbox group="evolution" fig-alt="Revised Career Prep home page on a navy background with three white cards: Search engineering postings, Create a prep plan, and Come back to saved plans."}
 
-![**Pre-release version.** Google sign-in, an engineering gear background, and the rename to Application & Interview Prep. The final release replaced this home page with a redesigned dashboard.](images/muddshpe/evo-4-current-home.jpg){.lightbox group="evolution" fig-alt="Current SHPE HMC Application and Interview Prep home page with the signed-in user, gear graphics, and cards for finding jobs, creating a prep plan, and saved plans."}
+![**Pre-release version.** Google sign-in, an engineering gear background, and the rename to Application & Interview Prep. The final release replaced this home page with a redesigned dashboard.](images/muddshpe/evo-4-current-home.jpg){.lightbox group="evolution" fig-alt="Pre-release SHPE HMC Application and Interview Prep home page with the signed-in user, gear graphics, and cards for finding jobs, creating a prep plan, and saved plans."}
+
+![**Final dashboard.** A preparation dashboard with progress across saved work, a single entry point to start a new prep plan, and recent plans to continue.](images/muddshpe/evo-5-final-dashboard.png){.lightbox group="evolution" fig-alt="Final muddSHPE dashboard titled Your preparation, showing a progress summary, a Start a new prep plan card with a Generate Prep Plan button, and a Continue where you left off list of saved application and interview prep plans."}
 :::
 
 The redesign taught me that passing tests doesn't mean a design fits what I want. I gave Claude Code more specific visual direction, using Linear as the main reference, and checked each revision by hand. Manual checks also caught horizontal scrolling on phones, which was fixed by reworking the header and plan tabs rather than hiding the overflow.
