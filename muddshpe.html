@@ -169,7 +169,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#demo" id="toc-demo" class="nav-link active" data-scroll-target="#demo">Demo</a></li>
   <li><a href="#problem-and-intended-users" id="toc-problem-and-intended-users" class="nav-link" data-scroll-target="#problem-and-intended-users">Problem and Intended Users</a></li>
   <li><a href="#how-it-works" id="toc-how-it-works" class="nav-link" data-scroll-target="#how-it-works">How It Works</a></li>
-  <li><a href="#current-features" id="toc-current-features" class="nav-link" data-scroll-target="#current-features">Current Features</a></li>
+  <li><a href="#features" id="toc-features" class="nav-link" data-scroll-target="#features">Features</a></li>
   <li><a href="#design-and-development-process" id="toc-design-and-development-process" class="nav-link" data-scroll-target="#design-and-development-process">Design and Development Process</a>
   <ul class="collapse">
   <li><a href="#problem-identification-and-initial-design" id="toc-problem-identification-and-initial-design" class="nav-link" data-scroll-target="#problem-identification-and-initial-design">Problem identification and initial design</a></li>
@@ -197,7 +197,7 @@ ul.task-list li input[type="checkbox"] {
 <section class="app-hero">
   <div class="app-hero-meta">
     <span class="eyebrow">ENGR 190BO · Harvey Mudd College</span>
-    <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>In active development</span>
+    <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Development complete</span>
   </div>
   <h1 class="app-hero-name">muddSHPE</h1>
   <p class="app-hero-tagline">Personalized internship application and interview preparation for engineering students.</p>
@@ -208,7 +208,7 @@ ul.task-list li input[type="checkbox"] {
     </a>
     <a class="btn btn-outline" href="#demo"><i class="bi bi-play-circle" aria-hidden="true"></i> Watch Demo</a>
   </div>
-  <p class="access-note"><i class="bi bi-lock" aria-hidden="true"></i> Sign-in is restricted to HMC-managed Google accounts.</p>
+  <p class="access-note"><i class="bi bi-lock" aria-hidden="true"></i> Guests can try a limited version. Registered accounts require an HMC-managed Google account.</p>
 </section>
 <section id="demo" class="level2">
 <h2 class="anchored" data-anchor-id="demo">Demo</h2>
@@ -230,7 +230,7 @@ ul.task-list li input[type="checkbox"] {
 <p><span class="walk-num" aria-hidden="true">1</span></p>
 <section id="add-a-resume-and-a-job-posting" class="level3 unlisted">
 <h3 class="unlisted anchored" data-anchor-id="add-a-resume-and-a-job-posting">Add a resume and a job posting</h3>
-<p><a href="images/muddshpe/walk-1-create-plan.jpg" class="lightbox" data-gallery="walkthrough" data-glightbox="description: .lightbox-desc-1;"><img src="images/muddshpe/walk-1-create-plan.jpg" class="img-fluid" alt="Create a prep plan screen with a resume upload box for PDF, PNG, or JPEG files, a saved-resume dropdown, and a text box for resume or experience."></a></p>
+<p><a href="images/muddshpe/walk-1-create-plan.jpg" class="lightbox" data-glightbox="description: .lightbox-desc-1;" data-gallery="walkthrough"><img src="images/muddshpe/walk-1-create-plan.jpg" class="img-fluid" alt="Create a prep plan screen with a resume upload box for PDF, PNG, or JPEG files, a saved-resume dropdown, and a text box for resume or experience."></a></p>
 <p>Students upload a resume, choose a saved one, or paste their experience. Standard PDFs are parsed on the server with pypdf, and scanned PDFs and images are read on the device with OCR. They then add a posting from internship search, saved postings, an imported URL, or a pasted description.</p>
 </section>
 </div>
@@ -238,16 +238,16 @@ ul.task-list li input[type="checkbox"] {
 <p><span class="walk-num" aria-hidden="true">2</span></p>
 <section id="review-personalized-preparation" class="level3 unlisted">
 <h3 class="unlisted anchored" data-anchor-id="review-personalized-preparation">Review personalized preparation</h3>
-<p><a href="images/muddshpe/walk-2-application-prep.jpg" class="lightbox" data-gallery="walkthrough" data-glightbox="description: .lightbox-desc-2;"><img src="images/muddshpe/walk-2-application-prep.jpg" class="img-fluid" alt="Application prep plan overview with tabs for next actions, resume suggestions, experiences, gaps, questions, and people to contact. Labels mark quotes from the resume and from the job posting."></a></p>
-<p>The LLM returns an application or interview plan. Quotes are labeled as coming from the student’s resume or from the posting, and anything the resume doesn’t show is listed as a gap to clarify instead of being filled in.</p>
+<p><a href="images/muddshpe/walk-2-application-prep.jpg" class="lightbox" data-glightbox="description: .lightbox-desc-2;" data-gallery="walkthrough"><img src="images/muddshpe/walk-2-application-prep.jpg" class="img-fluid" alt="Application prep plan overview with tabs for next actions, resume suggestions, experiences, gaps, questions, and people to contact. Labels mark quotes from the resume and from the job posting."></a></p>
+<p>A guided workflow walks students from the dashboard through an application or interview plan. Quotes are labeled as coming from the resume or the posting, gaps are listed instead of filled in, and Ask AI answers follow-up questions in the context of that plan.</p>
 </section>
 </div>
 <div class="walk-step">
 <p><span class="walk-num" aria-hidden="true">3</span></p>
 <section id="practice-the-interview" class="level3 unlisted">
 <h3 class="unlisted anchored" data-anchor-id="practice-the-interview">Practice the interview</h3>
-<p><a href="images/muddshpe/walk-3-voice-practice.jpg" class="lightbox" data-gallery="walkthrough" data-glightbox="description: .lightbox-desc-3;"><img src="images/muddshpe/walk-3-voice-practice.jpg" class="img-fluid" alt="Mock interview question about debugging a hardware and software integration issue, shown with the resume line it was based on and options to answer by typing or speaking."></a></p>
-<p>Students answer AI-written practice questions by typing or speaking and get rubric-based feedback. Each question shows the resume evidence it was based on, and the app states that scores are practice assessments, not hiring predictions.</p>
+<p><a href="images/muddshpe/walk-3-voice-practice.jpg" class="lightbox" data-glightbox="description: .lightbox-desc-3;" data-gallery="walkthrough"><img src="images/muddshpe/walk-3-voice-practice.jpg" class="img-fluid" alt="Mock interview question about debugging a hardware and software integration issue, shown with the resume line it was based on and options to answer by typing or speaking."></a></p>
+<p>Students run full mock interviews or practice a single STAR prompt from their plan, typing or speaking their answers and getting rubric-based feedback. Each question shows the resume evidence behind it, and scores are labeled as practice assessments, not hiring predictions.</p>
 </section>
 </div>
 </div>
@@ -255,13 +255,18 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Why use an LLM?</strong> Resumes and job postings are unstructured free text written in many different styles. Matching a student’s experiences to a posting’s requirements, explaining the connection, and writing role-specific questions takes language understanding that keyword matching alone can’t provide. Conventional code handles the rest: deduplication, filtering, ownership checks, and verifying that every quoted piece of evidence actually appears in the student’s documents.</p>
 </div>
 </section>
-<section id="current-features" class="level2">
-<h2 class="anchored" data-anchor-id="current-features">Current Features</h2>
+<section id="features" class="level2">
+<h2 class="anchored" data-anchor-id="features">Features</h2>
 <div class="card-grid feature-grid">
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></div>
     <h3 class="anchored">Application &amp; Interview Preparation</h3>
-    <p>Separate modes for applying (resume suggestions, next actions, gaps) and interviewing (STAR prompts, technical topics, questions to ask), with linked plans for the same job.</p>
+    <p>A redesigned dashboard leads into separate modes for applying (resume suggestions, next actions, gaps) and interviewing (STAR prompts, questions to ask), with technical topics in both and linked plans for the same job.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon"><i class="bi bi-chat-dots" aria-hidden="true"></i></div>
+    <h3 class="anchored">Ask AI Within Plans</h3>
+    <p>Contextual conversations inside each preparation plan, so follow-up questions are answered with that student's resume and posting in mind.</p>
   </div>
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-link-45deg" aria-hidden="true"></i></div>
@@ -286,12 +291,12 @@ ul.task-list li input[type="checkbox"] {
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-mic" aria-hidden="true"></i></div>
     <h3 class="anchored">Typed &amp; Spoken Mock Interviews</h3>
-    <p>Behavioral, technical, or mixed sessions answered by typing or speaking, with separate rubrics, retries, and saved history.</p>
+    <p>Behavioral, technical, or mixed sessions, or practice on one STAR prompt at a time, answered by typing or speaking, with separate rubrics, retries, and saved history.</p>
   </div>
   <div class="feature-card">
     <div class="feature-icon"><i class="bi bi-file-earmark-image" aria-hidden="true"></i></div>
-    <h3 class="anchored">Scanned PDF &amp; Image Resumes</h3>
-    <p>Scanned PDFs and PNG or JPEG resumes are read on the device with self-hosted Tesseract.js and PDF.js, and the extracted text stays editable.</p>
+    <h3 class="anchored">Flexible Resume Handling</h3>
+    <p>Standard PDFs, scanned PDFs, and PNG or JPEG resumes. Scans are read on the device with self-hosted Tesseract.js and PDF.js, and the extracted text stays editable.</p>
   </div>
 </div>
 </section>
@@ -325,8 +330,8 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="images/muddshpe/evo-4-current-home.jpg" class="lightbox" data-gallery="evolution" title="Current version. Google sign-in, an engineering gear background, and the rename to Application &amp; Interview Prep."><img src="images/muddshpe/evo-4-current-home.jpg" class="img-fluid figure-img" alt="Current SHPE HMC Application and Interview Prep home page with the signed-in user, gear graphics, and cards for finding jobs, creating a prep plan, and saved plans."></a></p>
-<figcaption><strong>Current version.</strong> Google sign-in, an engineering gear background, and the rename to Application &amp; Interview Prep.</figcaption>
+<p><a href="images/muddshpe/evo-4-current-home.jpg" class="lightbox" data-gallery="evolution" title="Pre-release version. Google sign-in, an engineering gear background, and the rename to Application &amp; Interview Prep. The final release replaced this home page with a redesigned dashboard."><img src="images/muddshpe/evo-4-current-home.jpg" class="img-fluid figure-img" alt="Current SHPE HMC Application and Interview Prep home page with the signed-in user, gear graphics, and cards for finding jobs, creating a prep plan, and saved plans."></a></p>
+<figcaption><strong>Pre-release version.</strong> Google sign-in, an engineering gear background, and the rename to Application &amp; Interview Prep. The final release replaced this home page with a redesigned dashboard.</figcaption>
 </figure>
 </div>
 </div>
@@ -359,6 +364,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Dec 2:</strong> Internship matching, convention directory and preparation, and mock interviews. Pod feedback session.</li>
 <li><strong>Dec 5:</strong> Spoken interview answers, more reliable uploads, and scanned-resume OCR.</li>
 <li><strong>Dec 6:</strong> Access restricted to HMC-managed accounts. The automated suite reached 1,453 passing tests.</li>
+<li><strong>Final release:</strong> Limited guest access restored, redesigned dashboard and guided workflow, single STAR prompt practice, Ask AI within plans, technical topics in both modes, and resume, mobile, navigation, security, and rate-limiting improvements.</li>
 </ul>
 </section>
 <div class="quarto-figure quarto-figure-center">
@@ -423,7 +429,7 @@ ul.task-list li input[type="checkbox"] {
   </div>
   <div class="fb-row" role="row">
     <span role="cell">Use Harvey Mudd-specific sign-in.</span>
-    <span role="cell">Sign-in now requires a verified HMC-managed Google account, enforced on the server.</span>
+    <span role="cell">Registered accounts require a verified HMC-managed Google account, enforced on the server. The final release added limited guest access for people outside HMC.</span>
   </div>
   <div class="fb-row" role="row">
     <span role="cell">The demo video needed narration and context.</span>
@@ -439,7 +445,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="arch-lanes">
     <section class="arch-lane lane-browser" aria-label="Browser, client-side">
       <h3 class="lane-title anchored"><i class="bi bi-laptop" aria-hidden="true"></i> Browser <span>client-side</span></h3>
-      <div class="arch-node"><strong>Student</strong><span>Signs in, uploads, practices</span></div>
+      <div class="arch-node"><strong>Student</strong><span>Signs in or continues as a guest, uploads, practices</span></div>
       <div class="arch-node"><strong>Frontend</strong><span>HTML, CSS, JavaScript</span></div>
       <div class="arch-node"><strong>Local OCR</strong><span>Tesseract.js + PDF.js, self-hosted, runs on the device</span></div>
       <div class="arch-node node-ext-edge"><strong>Speech recognition</strong><span>Web Speech API; the browser may send audio to its own speech service</span></div>
@@ -447,34 +453,33 @@ ul.task-list li input[type="checkbox"] {
     <div class="arch-link" aria-hidden="true"><span>HTTPS · resumes, OCR text, postings, answers</span><i class="bi bi-arrow-left-right link-h"></i><i class="bi bi-arrow-down-up link-v"></i></div>
     <section class="arch-lane lane-server" aria-label="Server, hosted on Railway">
       <h3 class="lane-title anchored"><i class="bi bi-hdd-stack" aria-hidden="true"></i> Server <span>Railway</span></h3>
-      <div class="arch-node"><strong>FastAPI backend</strong><span>Auth checks, PDF text extraction (pypdf), prompts, API calls</span></div>
+      <div class="arch-node"><strong>FastAPI backend</strong><span>Auth and guest limits, rate limiting, PDF text extraction (pypdf), prompts, API calls</span></div>
       <div class="arch-node"><strong>PostgreSQL</strong><span>Accounts, resumes, preparation plans, postings, matches, convention prep, mock interview history</span></div>
     </section>
     <div class="arch-link" aria-hidden="true"><span>API requests</span><i class="bi bi-arrow-left-right link-h"></i><i class="bi bi-arrow-down-up link-v"></i></div>
     <section class="arch-lane lane-external" aria-label="External services">
       <h3 class="lane-title anchored"><i class="bi bi-cloud" aria-hidden="true"></i> External services</h3>
-      <div class="arch-node"><strong>Google OAuth</strong><span>Sign-in, HMC accounts only</span></div>
-      <div class="arch-node"><strong>Glassroom</strong><span>LLM API gateway for preparation and feedback</span></div>
+      <div class="arch-node"><strong>Google OAuth</strong><span>Sign-in for registered HMC accounts</span></div>
+      <div class="arch-node"><strong>Glassroom</strong><span>LLM API gateway for preparation, Ask AI, and feedback</span></div>
       <div class="arch-node"><strong>JSearch</strong><span>Internship search</span></div>
       <div class="arch-node"><strong>Tavily</strong><span>Company research and networking</span></div>
     </section>
   </div>
-  <figcaption id="arch-caption">How muddSHPE's components connect. Standard PDFs are parsed on the server with pypdf; OCR for scanned PDFs and images runs entirely in the browser. Spoken answers are transcribed by the browser's speech recognition, which may use an external speech service. The FastAPI server on Railway handles sign-in through Google OAuth, stores data in PostgreSQL, and calls Glassroom, JSearch, and Tavily.</figcaption>
+  <figcaption id="arch-caption">How muddSHPE's components connect. Standard PDFs are parsed on the server with pypdf; OCR for scanned PDFs and images runs entirely in the browser. Spoken answers are transcribed by the browser's speech recognition, which may use an external speech service. The FastAPI server on Railway handles sign-in through Google OAuth, applies guest limits and rate limits, stores data in PostgreSQL, and calls Glassroom, JSearch, and Tavily.</figcaption>
 </figure>
-<p><strong>Data flow:</strong> a student signs in with an HMC Google account through Google OAuth. Standard PDF resumes are sent to the FastAPI backend, which extracts their text with pypdf. Scanned PDFs and images are read in the browser with Tesseract.js and PDF.js, and only the recognized text is sent. The student then picks a posting from internship search, saved postings, an imported URL, or a pasted description. The backend builds a prompt grounded in both documents, sends it through Glassroom, and returns the personalized preparation to the frontend. PostgreSQL stores accounts, saved resumes, preparation plans, postings, internship matching results, convention preparation, and mock interview history. Internship discovery and networking add results from JSearch and Tavily.</p>
+<p><strong>Data flow:</strong> a student signs in with an HMC Google account through Google OAuth or continues with limited guest access. Standard PDF resumes are sent to the FastAPI backend, which extracts their text with pypdf. Scanned PDFs and images are read in the browser with Tesseract.js and PDF.js, and only the recognized text is sent. The student then picks a posting from internship search, saved postings, an imported URL, or a pasted description. The backend builds a prompt grounded in both documents, sends it through Glassroom, and returns the personalized preparation to the frontend. Ask AI questions follow the same path, with the plan’s context included. PostgreSQL stores accounts, saved resumes, preparation plans, postings, internship matching results, convention preparation, and mock interview history. Internship discovery and networking add results from JSearch and Tavily.</p>
 </section>
 <section id="responsible-ai" class="level2">
 <h2 class="anchored" data-anchor-id="responsible-ai">Responsible AI</h2>
 <div class="ai-panel">
 <p><strong>Grounded, not trusted.</strong> The AI is told to use only the student’s material, and the server also checks every evidence quote against the resume and posting, dropping anything that doesn’t match. Missing qualifications are shown as gaps to clarify, never filled in.</p>
 <p><strong>No hiring predictions.</strong> Internship matches use qualitative fit labels instead of numerical scores, and mock interview scores are labeled as practice assessments. Matching quotes doesn’t guarantee that an AI interpretation is accurate, so students are asked to check suggestions against their own experience.</p>
-<p><strong>Privacy.</strong> Scanned-resume OCR runs on the device, uploaded files aren’t saved, and muddSHPE never receives or stores interview audio, only the transcript a student chooses to submit. Access is limited to HMC-managed accounts.</p>
+<p><strong>Privacy.</strong> Scanned-resume OCR runs on the device, uploaded files aren’t saved, and muddSHPE never receives or stores interview audio, only the transcript a student chooses to submit. Registered accounts are limited to HMC-managed Google accounts, guests get limited access, and rate limits protect the AI and search services.</p>
 </div>
 </section>
 <section id="future-development" class="level2">
 <h2 class="anchored" data-anchor-id="future-development">Future Development</h2>
 <ul>
-<li>Continued usability and reliability improvements.</li>
 <li>Convention-specific floor plans, booth locations, schedules, and networking tools.</li>
 <li>Improved speech transcription reliability.</li>
 </ul>
