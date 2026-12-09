@@ -250,6 +250,7 @@ a.lightbox { cursor: zoom-in; display: block; }
 .evo-grid .quarto-figure, .evo-grid figure { margin: 0; }
 .evo-grid img { width: 100%; height: auto; }
 .evo-grid .quarto-figure:first-child img { background: #fff; image-rendering: auto; }
+.evo-grid .quarto-figure:nth-child(5) { grid-column: 1 / -1; width: calc(50% - 0.7rem); justify-self: center; }
 
 /* Milestones + PR screenshot */
 .milestones { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1.5rem; align-items: start; margin: 1.2rem 0 1.5rem; }
@@ -368,6 +369,7 @@ main .poster-preview-mobile { display: none; margin: 0 0 1.5rem; }
   .poster-citation .btn { width: 100%; }
   .walkthrough { grid-template-columns: 1fr; }
   .evo-grid, .milestones, .review-wrap { grid-template-columns: 1fr; }
+  .evo-grid .quarto-figure:nth-child(5) { width: 100%; }
   .milestones .quarto-figure, .review-wrap .quarto-figure { max-width: 360px; margin: 0 auto; }
   .flow-steps { grid-template-columns: 1fr; gap: 1.6rem; }
   .flow-step:not(:last-child)::after { content: "\2193"; right: auto; left: 50%; top: auto; bottom: -1.45rem; transform: translateX(-50%); }
